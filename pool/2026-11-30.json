@@ -2,105 +2,105 @@
   "schema": "SIMPLE_POOL_V1",
   "target": "2026-11-30",
   "data_date": "2026-11-27",
-  "generated_at_taipei": "2026-11-28T07:35:28+08:00",
-  "run_reason": "schedule 20 15 * * 1-5",
+  "generated_at_taipei": "2026-11-30T11:42:36+08:00",
+  "run_reason": "schedule 40 22 * * 0-4",
   "sources": {
     "TPEX_COMPANY": {
       "status": "fresh",
-      "source_date": "2026-11-27",
+      "source_date": "2026-11-29",
       "rows": 899,
-      "fetched_at": "2026-11-28T07:34:39+08:00",
+      "fetched_at": "2026-11-30T11:41:56+08:00",
       "error": null
     },
     "TPEX_DAILY": {
       "status": "fresh",
       "source_date": "2026-11-27",
       "rows": 897,
-      "fetched_at": "2026-11-28T07:34:46+08:00",
+      "fetched_at": "2026-11-30T11:42:02+08:00",
       "error": null
     },
     "TPEX_DAYTRADE": {
       "status": "fresh",
       "source_date": "2026-11-30",
       "rows": 849,
-      "fetched_at": "2026-11-28T07:35:23+08:00",
+      "fetched_at": "2026-11-30T11:42:12+08:00",
       "error": null
     },
     "TPEX_DISPOSITION": {
       "status": "fresh",
       "source_date": null,
-      "rows": 31,
-      "fetched_at": "2026-11-28T07:34:57+08:00",
+      "rows": 29,
+      "fetched_at": "2026-11-30T11:42:10+08:00",
       "error": null
     },
     "TPEX_HALT": {
       "status": "fresh",
       "source_date": null,
       "rows": 366,
-      "fetched_at": "2026-11-28T07:35:22+08:00",
+      "fetched_at": "2026-11-30T11:42:11+08:00",
       "error": null
     },
     "TPEX_ISIN": {
       "status": "fresh",
       "source_date": null,
       "rows": 899,
-      "fetched_at": "2026-11-28T07:34:58+08:00",
+      "fetched_at": "2026-11-30T11:42:32+08:00",
       "error": null
     },
     "TPEX_STATUS": {
       "status": "fresh",
       "source_date": "2026-11-27",
       "rows": 20,
-      "fetched_at": "2026-11-28T07:34:53+08:00",
+      "fetched_at": "2026-11-30T11:42:06+08:00",
       "error": null
     },
     "TWSE_CHANGED": {
       "status": "fresh",
       "source_date": null,
       "rows": 10,
-      "fetched_at": "2026-11-28T07:34:40+08:00",
+      "fetched_at": "2026-11-30T11:41:56+08:00",
       "error": null
     },
     "TWSE_COMPANY": {
       "status": "fresh",
-      "source_date": "2026-11-27",
+      "source_date": "2026-11-29",
       "rows": 1098,
-      "fetched_at": "2026-11-28T07:34:38+08:00",
+      "fetched_at": "2026-11-30T11:41:55+08:00",
       "error": null
     },
     "TWSE_DAILY": {
       "status": "fresh",
       "source_date": "2026-11-27",
       "rows": 1126,
-      "fetched_at": "2026-11-28T07:34:39+08:00",
+      "fetched_at": "2026-11-30T11:41:56+08:00",
       "error": null
     },
     "TWSE_DAYTRADE": {
       "status": "fresh",
       "source_date": "2026-11-30",
       "rows": 1244,
-      "fetched_at": "2026-11-28T07:34:42+08:00",
+      "fetched_at": "2026-11-30T11:41:58+08:00",
       "error": null
     },
     "TWSE_DISPOSITION": {
       "status": "fresh",
       "source_date": null,
       "rows": 14,
-      "fetched_at": "2026-11-28T07:34:40+08:00",
+      "fetched_at": "2026-11-30T11:41:57+08:00",
       "error": null
     },
     "TWSE_HALT": {
       "status": "fresh",
       "source_date": null,
       "rows": 1,
-      "fetched_at": "2026-11-28T07:34:41+08:00",
+      "fetched_at": "2026-11-30T11:41:57+08:00",
       "error": null
     },
     "TWSE_HOLIDAY": {
       "status": "fresh",
       "source_date": "2027-12-31",
       "rows": 29,
-      "fetched_at": "2026-11-28T07:34:37+08:00",
+      "fetched_at": "2026-11-30T11:41:53+08:00",
       "error": null
     }
   },
@@ -121,11 +121,11 @@
       "TPEX": 125
     },
     "excluded_by_reason": {
-      "disposition": 11,
+      "disposition": 10,
       "low_volume": 936,
       "no_quote": 3,
       "not_common_stock": 39,
-      "not_daytrade_listed": 6,
+      "not_daytrade_listed": 7,
       "price_out_of_range": 600
     }
   },
@@ -906,7 +906,7 @@
     {"market": "TPEX", "symbol": "4974", "reason": "low_volume", "name": "亞泰", "industry": "28", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4995", "reason": "low_volume", "name": "晶達", "industry": "26", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "5011", "reason": "price_out_of_range", "name": "久陽", "industry": "10", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TPEX", "symbol": "5013", "reason": "disposition", "name": "強新", "industry": "10", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": true, "halted": false, "changed": false, "special": false}},
+    {"market": "TPEX", "symbol": "5013", "reason": "not_daytrade_listed", "name": "強新", "industry": "10", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "5014", "reason": "price_out_of_range", "name": "建錩", "industry": "10", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "5015", "reason": "price_out_of_range", "name": "華祺", "industry": "10", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "5016", "reason": "low_volume", "name": "松和", "industry": "10", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
