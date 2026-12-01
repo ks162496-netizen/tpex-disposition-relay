@@ -2,7 +2,7 @@
   "source_name": "TPEx company profiles",
   "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
   "resolved_source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-  "record_count": 898,
+  "record_count": 899,
   "records": [
     {
       "SecuritiesCompanyCode": "1240",
@@ -3925,6 +3925,11 @@
       "SecuritiesIndustryCode": "05"
     },
     {
+      "SecuritiesCompanyCode": "7889",
+      "CompanyAbbreviation": "騰勢",
+      "SecuritiesIndustryCode": "02"
+    },
+    {
       "SecuritiesCompanyCode": "8024",
       "CompanyAbbreviation": "佑華",
       "SecuritiesIndustryCode": "24"
@@ -4496,18 +4501,18 @@
     }
   ],
   "response_metadata": {
-    "etag": "\"6b0d96f4-10822e\"",
-    "last_modified": "Mon, 30 Nov 2026 15:32:04 GMT",
+    "etag": "\"6b0e9b1e-1086be\"",
+    "last_modified": "Tue, 01 Dec 2026 10:02:06 GMT",
     "content_type": "application/json"
   },
-  "fetched_at_utc": "2026-11-30T23:05:30.463356Z",
-  "fetched_at_taipei": "2026-12-01T07:05:30.463356+08:00",
+  "fetched_at_utc": "2026-12-01T11:57:19.078682Z",
+  "fetched_at_taipei": "2026-12-01T19:57:19.078682+08:00",
   "source_publication_date": "UNKNOWN",
   "covered_through": "UNKNOWN",
   "refresh_status": "fresh_fetch_native_coverage_unknown",
   "refresh_error": null,
-  "last_attempt_at": "2026-11-30T23:05:28.356629Z",
-  "last_successful_fetch_at": "2026-11-30T23:05:30.463356Z",
+  "last_attempt_at": "2026-12-01T11:57:16.954601Z",
+  "last_successful_fetch_at": "2026-12-01T11:57:19.078682Z",
   "stale": true,
   "schema_version": 1,
   "dataset": "company_profiles",
