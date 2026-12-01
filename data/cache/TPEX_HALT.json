@@ -1,7 +1,7 @@
 {
   "id": "TPEX_HALT",
   "source_date": null,
-  "fetched_at": "2026-12-01T06:53:27+08:00",
+  "fetched_at": "2026-12-01T19:13:04+08:00",
   "rows": [
     {"code":"1788","halt":"2026-06-18","resume":null},
     {"code":"1788","halt":null,"resume":"2026-06-22"},
@@ -28,6 +28,7 @@
     {"code":"4174","halt":"2026-11-13","resume":null},
     {"code":"4174","halt":null,"resume":"2026-11-16"},
     {"code":"4174","halt":"2026-11-30","resume":null},
+    {"code":"4174","halt":null,"resume":"2026-12-01"},
     {"code":"4303","halt":"2026-04-28","resume":null},
     {"code":"4303","halt":null,"resume":"2026-04-29"},
     {"code":"4987","halt":"2026-02-09","resume":null},
@@ -366,6 +367,8 @@
     {"code":"739858","halt":null,"resume":"2026-07-16"},
     {"code":"8047","halt":"2026-05-13","resume":null},
     {"code":"8047","halt":null,"resume":"2026-05-14"},
+    {"code":"8087","halt":"2026-12-01","resume":null},
+    {"code":"80872","halt":"2026-12-01","resume":null},
     {"code":"8426","halt":"2026-11-12","resume":null},
     {"code":"8426","halt":null,"resume":"2026-11-13"},
     {"code":"9960","halt":"2026-04-28","resume":null},
