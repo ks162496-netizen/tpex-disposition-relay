@@ -2,134 +2,132 @@
   "schema": "SIMPLE_POOL_V1",
   "target": "2026-12-03",
   "data_date": "2026-12-02",
-  "generated_at_taipei": "2026-12-02T21:09:56+08:00",
-  "run_reason": "schedule 20 15 * * 1-5",
+  "generated_at_taipei": "2026-12-03T01:50:56+08:00",
+  "run_reason": "schedule 40 22 * * 0-4",
   "sources": {
     "TPEX_COMPANY": {
       "status": "fresh",
       "source_date": "2026-12-02",
       "rows": 900,
-      "fetched_at": "2026-12-02T21:09:38+08:00",
+      "fetched_at": "2026-12-03T01:50:38+08:00",
       "error": null
     },
     "TPEX_DAILY": {
       "status": "fresh",
       "source_date": "2026-12-02",
       "rows": 899,
-      "fetched_at": "2026-12-02T21:09:46+08:00",
+      "fetched_at": "2026-12-03T01:50:48+08:00",
       "error": null
     },
     "TPEX_DAYTRADE": {
       "status": "fresh",
-      "source_date": "2026-12-02",
-      "rows": 858,
-      "fetched_at": "2026-12-02T21:09:50+08:00",
-      "error": "2026-12-03: not published"
+      "source_date": "2026-12-03",
+      "rows": 860,
+      "fetched_at": "2026-12-03T01:50:51+08:00",
+      "error": null
     },
     "TPEX_DISPOSITION": {
       "status": "fresh",
       "source_date": null,
       "rows": 10,
-      "fetched_at": "2026-12-02T21:09:47+08:00",
+      "fetched_at": "2026-12-03T01:50:49+08:00",
       "error": null
     },
     "TPEX_HALT": {
       "status": "fresh",
       "source_date": null,
       "rows": 372,
-      "fetched_at": "2026-12-02T21:09:48+08:00",
+      "fetched_at": "2026-12-03T01:50:50+08:00",
       "error": null
     },
     "TPEX_ISIN": {
       "status": "fresh",
       "source_date": null,
       "rows": 900,
-      "fetched_at": "2026-12-02T21:09:35+08:00",
+      "fetched_at": "2026-12-03T01:50:38+08:00",
       "error": null
     },
     "TPEX_STATUS": {
       "status": "fresh",
       "source_date": "2026-12-02",
       "rows": 20,
-      "fetched_at": "2026-12-02T21:09:47+08:00",
+      "fetched_at": "2026-12-03T01:50:48+08:00",
       "error": null
     },
     "TWSE_CHANGED": {
       "status": "fresh",
       "source_date": null,
       "rows": 10,
-      "fetched_at": "2026-12-02T21:09:36+08:00",
+      "fetched_at": "2026-12-03T01:50:38+08:00",
       "error": null
     },
     "TWSE_COMPANY": {
       "status": "fresh",
       "source_date": "2026-12-01",
       "rows": 1098,
-      "fetched_at": "2026-12-02T21:09:35+08:00",
+      "fetched_at": "2026-12-03T01:50:36+08:00",
       "error": null
     },
     "TWSE_DAILY": {
       "status": "fresh",
       "source_date": "2026-12-02",
       "rows": 1125,
-      "fetched_at": "2026-12-02T21:09:43+08:00",
+      "fetched_at": "2026-12-03T01:50:47+08:00",
       "error": null,
       "note": "www fallback: https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261202&type=ALLBUT0999&response=json"
     },
     "TWSE_DAYTRADE": {
       "status": "fresh",
-      "source_date": "2026-12-02",
-      "rows": 1253,
-      "fetched_at": "2026-12-02T21:09:38+08:00",
-      "error": null
+      "source_date": "2026-12-03",
+      "rows": 1252,
+      "fetched_at": "2026-12-03T01:50:51+08:00",
+      "error": null,
+      "note": "www fallback: https://www.twse.com.tw/rwd/zh/dayTrading/TWTB4U?date=20261203&selectType=All&response=json"
     },
     "TWSE_DISPOSITION": {
       "status": "fresh",
       "source_date": null,
       "rows": 4,
-      "fetched_at": "2026-12-02T21:09:37+08:00",
+      "fetched_at": "2026-12-03T01:50:39+08:00",
       "error": null
     },
     "TWSE_HALT": {
       "status": "fresh",
       "source_date": null,
       "rows": 1,
-      "fetched_at": "2026-12-02T21:09:37+08:00",
+      "fetched_at": "2026-12-03T01:50:40+08:00",
       "error": null
     },
     "TWSE_HOLIDAY": {
       "status": "fresh",
       "source_date": "2027-12-31",
       "rows": 29,
-      "fetched_at": "2026-12-02T21:09:33+08:00",
+      "fetched_at": "2026-12-03T01:50:35+08:00",
       "error": null
     }
   },
   "daytrade_list_date": {
-    "TWSE": "2026-12-02",
-    "TPEX": "2026-12-02"
+    "TWSE": "2026-12-03",
+    "TPEX": "2026-12-03"
   },
   "daytrade_fallback": {
-    "TWSE": true,
-    "TPEX": true
+    "TWSE": false,
+    "TPEX": false
   },
   "skipped_markets": {},
-  "warnings": [
-    "TWSE day-trade list for 2026-12-03 not published yet; using list of 2026-12-02",
-    "TPEX day-trade list for 2026-12-03 not published yet; using list of 2026-12-02"
-  ],
+  "warnings": [],
   "counts": {
-    "members": 541,
+    "members": 544,
     "by_market": {
-      "TWSE": 370,
-      "TPEX": 171
+      "TWSE": 371,
+      "TPEX": 173
     },
     "excluded_by_reason": {
       "disposition": 1,
       "low_volume": 849,
       "no_quote": 2,
       "not_common_stock": 38,
-      "not_daytrade_listed": 10,
+      "not_daytrade_listed": 7,
       "price_out_of_range": 585
     }
   },
@@ -209,6 +207,7 @@
     {"market": "TPEX", "symbol": "4542", "name": "科嶠", "industry": "28", "close": 175.5, "volume_lots": 1276, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4556", "name": "旭然", "industry": "20", "close": 87.6, "volume_lots": 753, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4561", "name": "健椿", "industry": "05", "close": 43.25, "volume_lots": 752, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
+    {"market": "TPEX", "symbol": "4577", "name": "達航科技", "industry": "31", "close": 85.6, "volume_lots": 532, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4707", "name": "磐亞", "industry": "21", "close": 24.15, "volume_lots": 1394, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4743", "name": "合一", "industry": "22", "close": 37.55, "volume_lots": 1001, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4760", "name": "勤凱科技", "industry": "31", "close": 231.5, "volume_lots": 661, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -291,6 +290,7 @@
     {"market": "TPEX", "symbol": "6667", "name": "信紘科", "industry": "31", "close": 260.0, "volume_lots": 792, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6690", "name": "安碁資訊", "industry": "36", "close": 232.0, "volume_lots": 3750, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6693", "name": "廣閎科", "industry": "24", "close": 113.5, "volume_lots": 1430, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
+    {"market": "TPEX", "symbol": "6697", "name": "東捷資訊", "industry": "30", "close": 60.1, "volume_lots": 578, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6708", "name": "天擎", "industry": "24", "close": 68.4, "volume_lots": 1189, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6725", "name": "矽科宏晟", "industry": "31", "close": 185.0, "volume_lots": 663, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6727", "name": "亞泰金屬", "industry": "28", "close": 297.5, "volume_lots": 1150, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -544,6 +544,7 @@
     {"market": "TWSE", "symbol": "3481", "name": "群創", "industry": "26", "close": 35.6, "volume_lots": 135988, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3504", "name": "揚明光", "industry": "26", "close": 48.15, "volume_lots": 787, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3518", "name": "柏騰", "industry": "31", "close": 35.3, "volume_lots": 5515, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
+    {"market": "TWSE", "symbol": "3532", "name": "台勝科", "industry": "24", "close": 224.0, "volume_lots": 1186, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3535", "name": "晶彩科", "industry": "26", "close": 60.8, "volume_lots": 614, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3543", "name": "州巧", "industry": "26", "close": 44.15, "volume_lots": 1113, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3545", "name": "敦泰", "industry": "24", "close": 38.1, "volume_lots": 690, "sell_first_suspended": false, "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -888,7 +889,7 @@
     {"market": "TPEX", "symbol": "3685", "reason": "not_daytrade_listed", "name": "元創精密", "industry": "05", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "3687", "reason": "low_volume", "name": "歐買尬", "industry": "36", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "3689", "reason": "low_volume", "name": "湧德", "industry": "28", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TPEX", "symbol": "3691", "reason": "disposition", "name": "碩禾", "industry": "26", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": true, "halted": false, "changed": false, "special": false}},
+    {"market": "TPEX", "symbol": "3691", "reason": "disposition", "name": "碩禾", "industry": "26", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": true, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "3709", "reason": "low_volume", "name": "鑫聯大投控", "industry": "25", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "3710", "reason": "price_out_of_range", "name": "連展投控", "industry": "28", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": true}},
     {"market": "TPEX", "symbol": "3713", "reason": "price_out_of_range", "name": "新晶投控", "industry": "35", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -960,7 +961,6 @@
     {"market": "TPEX", "symbol": "4558", "reason": "price_out_of_range", "name": "寶緯", "industry": "05", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4563", "reason": "low_volume", "name": "百德", "industry": "05", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4568", "reason": "low_volume", "name": "科際精密", "industry": "05", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TPEX", "symbol": "4577", "reason": "not_daytrade_listed", "name": "達航科技", "industry": "31", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4580", "reason": "low_volume", "name": "捷流閥業", "industry": "05", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4584", "reason": "price_out_of_range", "name": "君帆", "industry": "05", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4609", "reason": "price_out_of_range", "name": "唐鋒", "industry": "38", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": true}},
@@ -973,7 +973,7 @@
     {"market": "TPEX", "symbol": "4726", "reason": "price_out_of_range", "name": "永昕", "industry": "22", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4728", "reason": "price_out_of_range", "name": "雙美", "industry": "22", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4729", "reason": "price_out_of_range", "name": "熒茂", "industry": "26", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TPEX", "symbol": "4735", "reason": "low_volume", "name": "豪展", "industry": "22", "flags": {"daytrade": true, "sell_first_suspended": true, "disposition": false, "halted": false, "changed": false, "special": false}},
+    {"market": "TPEX", "symbol": "4735", "reason": "low_volume", "name": "豪展", "industry": "22", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4741", "reason": "low_volume", "name": "泓瀚", "industry": "21", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4744", "reason": "low_volume", "name": "皇將", "industry": "22", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "4745", "reason": "price_out_of_range", "name": "合富-KY", "industry": "22", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -1226,7 +1226,6 @@
     {"market": "TPEX", "symbol": "6683", "reason": "price_out_of_range", "name": "雍智科技", "industry": "24", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6684", "reason": "low_volume", "name": "安格", "industry": "24", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6692", "reason": "price_out_of_range", "name": "進能服", "industry": "35", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TPEX", "symbol": "6697", "reason": "not_daytrade_listed", "name": "東捷資訊", "industry": "30", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6703", "reason": "low_volume", "name": "軒郁", "industry": "22", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6712", "reason": "low_volume", "name": "長聖", "industry": "22", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6716", "reason": "low_volume", "name": "應廣", "industry": "24", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -1327,7 +1326,7 @@
     {"market": "TPEX", "symbol": "7810", "reason": "low_volume", "name": "捷創科技", "industry": "24", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "7811", "reason": "low_volume", "name": "民盛", "industry": "37", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "7814", "reason": "low_volume", "name": "海昌生技", "industry": "22", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TPEX", "symbol": "7819", "reason": "low_volume", "name": "精誠金融", "industry": "30", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
+    {"market": "TPEX", "symbol": "7819", "reason": "low_volume", "name": "精誠金融", "industry": "30", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "7820", "reason": "low_volume", "name": "立盈", "industry": "35", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "7825", "reason": "low_volume", "name": "和亞智慧", "industry": "31", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "7828", "reason": "price_out_of_range", "name": "創新服務", "industry": "24", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -1678,7 +1677,7 @@
     {"market": "TWSE", "symbol": "2428", "reason": "low_volume", "name": "興勤", "industry": "28", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "2429", "reason": "low_volume", "name": "銘旺科", "industry": "26", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "2430", "reason": "price_out_of_range", "name": "燦坤", "industry": "29", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TWSE", "symbol": "2431", "reason": "price_out_of_range", "name": "聯昌", "industry": "28", "flags": {"daytrade": true, "sell_first_suspended": true, "disposition": false, "halted": false, "changed": false, "special": false}},
+    {"market": "TWSE", "symbol": "2431", "reason": "price_out_of_range", "name": "聯昌", "industry": "28", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "2432", "reason": "low_volume", "name": "倚天酷碁-創", "industry": "25", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "2433", "reason": "low_volume", "name": "互盛電", "industry": "31", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "2434", "reason": "low_volume", "name": "統懋", "industry": "24", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -1842,7 +1841,6 @@
     {"market": "TWSE", "symbol": "3515", "reason": "low_volume", "name": "華擎", "industry": "25", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3528", "reason": "low_volume", "name": "安馳", "industry": "29", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3530", "reason": "low_volume", "name": "晶相光", "industry": "24", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TWSE", "symbol": "3532", "reason": "not_daytrade_listed", "name": "台勝科", "industry": "24", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3533", "reason": "price_out_of_range", "name": "嘉澤", "industry": "28", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3550", "reason": "price_out_of_range", "name": "聯穎", "industry": "28", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3557", "reason": "price_out_of_range", "name": "嘉威", "industry": "38", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -1855,7 +1853,7 @@
     {"market": "TWSE", "symbol": "3617", "reason": "low_volume", "name": "碩天", "industry": "31", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3622", "reason": "low_volume", "name": "洋華", "industry": "26", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3652", "reason": "low_volume", "name": "精聯", "industry": "25", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TWSE", "symbol": "3653", "reason": "price_out_of_range", "name": "健策", "industry": "28", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
+    {"market": "TWSE", "symbol": "3653", "reason": "price_out_of_range", "name": "健策", "industry": "28", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3661", "reason": "price_out_of_range", "name": "世芯-KY", "industry": "24", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3665", "reason": "price_out_of_range", "name": "貿聯-KY", "industry": "31", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "3669", "reason": "low_volume", "name": "圓展", "industry": "27", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -1882,7 +1880,7 @@
     {"market": "TWSE", "symbol": "4190", "reason": "low_volume", "name": "佐登-KY", "industry": "22", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4195", "reason": "price_out_of_range", "name": "基米-創", "industry": "22", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4306", "reason": "price_out_of_range", "name": "炎洲", "industry": "03", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TWSE", "symbol": "4414", "reason": "price_out_of_range", "name": "如興", "industry": "04", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
+    {"market": "TWSE", "symbol": "4414", "reason": "price_out_of_range", "name": "如興", "industry": "04", "flags": {"daytrade": true, "sell_first_suspended": true, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4426", "reason": "price_out_of_range", "name": "利勤", "industry": "04", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4438", "reason": "low_volume", "name": "廣越", "industry": "04", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4439", "reason": "low_volume", "name": "冠星-KY", "industry": "04", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -1900,7 +1898,7 @@
     {"market": "TWSE", "symbol": "4571", "reason": "low_volume", "name": "鈞興-KY", "industry": "05", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4572", "reason": "low_volume", "name": "駐龍", "industry": "05", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4581", "reason": "price_out_of_range", "name": "光隆精密-KY", "industry": "12", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TWSE", "symbol": "4582", "reason": "price_out_of_range", "name": "聚恆-創", "industry": "35", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
+    {"market": "TWSE", "symbol": "4582", "reason": "price_out_of_range", "name": "聚恆-創", "industry": "35", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4583", "reason": "low_volume", "name": "台灣精銳", "industry": "05", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4585", "reason": "low_volume", "name": "達明", "industry": "31", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4588", "reason": "low_volume", "name": "玖鼎電力", "industry": "31", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -1914,7 +1912,7 @@
     {"market": "TWSE", "symbol": "4770", "reason": "low_volume", "name": "上品", "industry": "21", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4771", "reason": "low_volume", "name": "望隼", "industry": "22", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4807", "reason": "low_volume", "name": "日成-KY", "industry": "18", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TWSE", "symbol": "4912", "reason": "low_volume", "name": "聯德控股-KY", "industry": "28", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
+    {"market": "TWSE", "symbol": "4912", "reason": "low_volume", "name": "聯德控股-KY", "industry": "28", "flags": {"daytrade": true, "sell_first_suspended": true, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4930", "reason": "price_out_of_range", "name": "燦星網", "industry": "06", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4934", "reason": "price_out_of_range", "name": "太極", "industry": "26", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "4935", "reason": "low_volume", "name": "茂林-KY", "industry": "26", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -1983,7 +1981,7 @@
     {"market": "TWSE", "symbol": "6235", "reason": "low_volume", "name": "華孚", "industry": "25", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "6243", "reason": "low_volume", "name": "迅杰", "industry": "24", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "6272", "reason": "low_volume", "name": "驊陞", "industry": "28", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TWSE", "symbol": "6277", "reason": "low_volume", "name": "宏正", "industry": "25", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
+    {"market": "TWSE", "symbol": "6277", "reason": "low_volume", "name": "宏正", "industry": "25", "flags": {"daytrade": true, "sell_first_suspended": true, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "6281", "reason": "low_volume", "name": "全國電", "industry": "29", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "6283", "reason": "price_out_of_range", "name": "淳安", "industry": "31", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "6405", "reason": "low_volume", "name": "悅城", "industry": "26", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
@@ -2151,7 +2149,7 @@
     {"market": "TWSE", "symbol": "8908", "reason": "low_volume", "name": "欣雄", "industry": "23", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "8940", "reason": "price_out_of_range", "name": "新天地", "industry": "16", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "8996", "reason": "price_out_of_range", "name": "高力", "industry": "05", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TWSE", "symbol": "9103", "reason": "not_common_stock", "name": "美德醫療-DR", "industry": "91", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
+    {"market": "TWSE", "symbol": "9103", "reason": "not_common_stock", "name": "美德醫療-DR", "industry": "91", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "9105", "reason": "not_common_stock", "name": "泰金寶-DR", "industry": "91", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TWSE", "symbol": "9110", "reason": "not_common_stock", "name": "越南控-DR", "industry": "91", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": true, "special": false}},
     {"market": "TWSE", "symbol": "9136", "reason": "not_common_stock", "name": "巨騰-DR", "industry": "91", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
