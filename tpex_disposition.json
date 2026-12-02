@@ -4,10 +4,10 @@
   "source_name": "TPEx 上櫃處置有價證券資訊",
   "source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
   "resolved_source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
-  "fetched_at_utc": "2026-12-02T18:19:59.022554Z",
-  "fetched_at_taipei": "2026-12-03T02:19:59.022554+08:00",
-  "last_attempt_at": "2026-12-02T18:19:58.087764Z",
-  "last_successful_fetch_at": "2026-12-02T18:19:59.022554Z",
+  "fetched_at_utc": "2026-12-02T21:41:47.646946Z",
+  "fetched_at_taipei": "2026-12-03T05:41:47.646946+08:00",
+  "last_attempt_at": "2026-12-02T21:41:46.739557Z",
+  "last_successful_fetch_at": "2026-12-02T21:41:47.646946Z",
   "source_publication_date": "2026-12-02",
   "effective_periods": [
     {
@@ -142,12 +142,12 @@
   },
   "auxiliary_sources": {
     "company_profiles": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-02T07:31:51.062672Z",
-      "last_attempt_at": "2026-12-02T18:19:59.022554Z",
-      "last_successful_fetch_at": "2026-12-02T07:31:51.062672Z",
+      "source_fetched_at_utc": "2026-12-02T21:41:50.301623Z",
+      "last_attempt_at": "2026-12-02T21:41:47.646946Z",
+      "last_successful_fetch_at": "2026-12-02T21:41:50.301623Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -158,15 +158,15 @@
         "policy_completed_trading_days": 5,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     },
     "institutions": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-02T07:31:53.219214Z",
-      "last_attempt_at": "2026-12-02T18:19:59.022554Z",
-      "last_successful_fetch_at": "2026-12-02T07:31:53.219214Z",
+      "source_fetched_at_utc": "2026-12-02T21:41:53.881493Z",
+      "last_attempt_at": "2026-12-02T21:41:47.646946Z",
+      "last_successful_fetch_at": "2026-12-02T21:41:53.881493Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -177,15 +177,15 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     },
     "margin": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-02T07:31:56.568161Z",
-      "last_attempt_at": "2026-12-02T18:19:59.022554Z",
-      "last_successful_fetch_at": "2026-12-02T07:31:56.568161Z",
+      "source_fetched_at_utc": "2026-12-02T21:41:55.345735Z",
+      "last_attempt_at": "2026-12-02T21:41:47.646946Z",
+      "last_successful_fetch_at": "2026-12-02T21:41:55.345735Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -196,15 +196,15 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     },
     "tdcc": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-02T07:32:02.649765Z",
-      "last_attempt_at": "2026-12-02T18:19:59.022554Z",
-      "last_successful_fetch_at": "2026-12-02T07:32:02.649765Z",
+      "source_fetched_at_utc": "2026-12-02T21:41:59.888009Z",
+      "last_attempt_at": "2026-12-02T21:41:47.646946Z",
+      "last_successful_fetch_at": "2026-12-02T21:41:59.888009Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -215,7 +215,7 @@
         "policy_completed_trading_days": null,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     }
   }
 }
