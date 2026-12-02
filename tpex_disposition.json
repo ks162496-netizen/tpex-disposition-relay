@@ -4,12 +4,27 @@
   "source_name": "TPEx 上櫃處置有價證券資訊",
   "source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
   "resolved_source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
-  "fetched_at_utc": "2026-12-02T07:31:48.668845Z",
-  "fetched_at_taipei": "2026-12-02T15:31:48.668845+08:00",
-  "last_attempt_at": "2026-12-02T07:31:43.969183Z",
-  "last_successful_fetch_at": "2026-12-02T07:31:48.668845Z",
-  "source_publication_date": "2026-11-27",
+  "fetched_at_utc": "2026-12-02T18:19:59.022554Z",
+  "fetched_at_taipei": "2026-12-03T02:19:59.022554+08:00",
+  "last_attempt_at": "2026-12-02T18:19:58.087764Z",
+  "last_successful_fetch_at": "2026-12-02T18:19:59.022554Z",
+  "source_publication_date": "2026-12-02",
   "effective_periods": [
+    {
+      "security_code": "3691",
+      "from": "2026-12-03",
+      "through": "2026-12-09"
+    },
+    {
+      "security_code": "36913",
+      "from": "2026-12-03",
+      "through": "2026-12-09"
+    },
+    {
+      "security_code": "711809",
+      "from": "2026-12-03",
+      "through": "2026-12-09"
+    },
     {
       "security_code": "5013",
       "from": "2026-11-30",
@@ -34,16 +49,6 @@
       "security_code": "7856",
       "from": "2026-11-27",
       "through": "2026-12-03"
-    },
-    {
-      "security_code": "4577",
-      "from": "2026-11-26",
-      "through": "2026-12-02"
-    },
-    {
-      "security_code": "6697",
-      "from": "2026-11-26",
-      "through": "2026-12-02"
     }
   ],
   "covered_through": "UNKNOWN",
@@ -52,18 +57,43 @@
   "eligibility_status": "UNKNOWN_SOURCE_ROLE_BINDING",
   "complete_response_structure": true,
   "empty_result_basis": null,
-  "record_count": 7,
+  "record_count": 8,
   "security_codes": [
     "3259",
-    "4577",
+    "3691",
+    "36913",
     "5013",
     "61828",
-    "6697",
     "68301",
+    "711809",
     "7856"
   ],
-  "security_code_count": 7,
+  "security_code_count": 8,
   "records": [
+    {
+      "公布日期": "1151202",
+      "證券代號": "3691",
+      "證券名稱": "碩禾",
+      "處置起訖時間": "1151203~1151209",
+      "處置原因": "連續3個營業日",
+      "處置內容": "* 公布日期：115/12/02* 證券代號：3691* 證券名稱：碩禾電子材料股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年12月3日起5個營業日(115年12月3日至115年12月9日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
+    },
+    {
+      "公布日期": "1151202",
+      "證券代號": "36913",
+      "證券名稱": "碩禾三",
+      "處置起訖時間": "1151203~1151209",
+      "處置原因": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "處置內容": "* 公布日期：115/12/02* 證券代號：36913* 證券名稱：碩禾電子材料股份有限公司國內第三次有擔保轉換公司債* 處置原因：該轉換公司債之標的證券上櫃股票碩禾電子材料股份有限公司(代號：3691)經本中心發布再次處置* 處置起訖期間：自115年12月3日起5個營業日(115年12月3日至115年12月9日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。"
+    },
+    {
+      "公布日期": "1151202",
+      "證券代號": "711809",
+      "證券名稱": "聖暉*永豐64購02",
+      "處置起訖時間": "1151203~1151209",
+      "處置原因": "連續3個營業日",
+      "處置內容": "* 公布日期：115/12/02* 證券代號：711809* 證券名稱：聖暉*永豐64購02* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年12月3日起5個營業日(115年12月3日至115年12月9日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。"
+    },
     {
       "公布日期": "1151127",
       "證券代號": "5013",
@@ -103,22 +133,6 @@
       "處置起訖時間": "1151127~1151203",
       "處置原因": "連續3個營業日",
       "處置內容": "* 公布日期：115/11/26* 證券代號：7856* 證券名稱：漢民測試系統股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年11月27日起5個營業日(115年11月27日至115年12月3日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。"
-    },
-    {
-      "公布日期": "1151125",
-      "證券代號": "4577",
-      "證券名稱": "達航科技",
-      "處置起訖時間": "1151126~1151202",
-      "處置原因": "連續3個營業日",
-      "處置內容": "* 公布日期：115/11/25* 證券代號：4577* 證券名稱：達航科技股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年11月26日起5個營業日(115年11月26日至115年12月2日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
-    },
-    {
-      "公布日期": "1151125",
-      "證券代號": "6697",
-      "證券名稱": "東捷資訊",
-      "處置起訖時間": "1151126~1151202",
-      "處置原因": "連續3個營業日",
-      "處置內容": "* 公布日期：115/11/25* 證券代號：6697* 證券名稱：東捷資訊服務股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年11月26日起5個營業日(115年11月26日至115年12月2日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
     }
   ],
   "response_metadata": {
@@ -128,11 +142,11 @@
   },
   "auxiliary_sources": {
     "company_profiles": {
-      "status": "fresh_fetch_native_coverage_unknown",
+      "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-02T07:31:51.062672Z",
-      "last_attempt_at": "2026-12-02T07:31:48.668845Z",
+      "last_attempt_at": "2026-12-02T18:19:59.022554Z",
       "last_successful_fetch_at": "2026-12-02T07:31:51.062672Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -144,14 +158,14 @@
         "policy_completed_trading_days": 5,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": null
+      "refresh_error": "BudgetExceeded"
     },
     "institutions": {
-      "status": "fresh_fetch_native_coverage_unknown",
+      "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-02T07:31:53.219214Z",
-      "last_attempt_at": "2026-12-02T07:31:48.668845Z",
+      "last_attempt_at": "2026-12-02T18:19:59.022554Z",
       "last_successful_fetch_at": "2026-12-02T07:31:53.219214Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -163,14 +177,14 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": null
+      "refresh_error": "BudgetExceeded"
     },
     "margin": {
-      "status": "fresh_fetch_native_coverage_unknown",
+      "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-02T07:31:56.568161Z",
-      "last_attempt_at": "2026-12-02T07:31:48.668845Z",
+      "last_attempt_at": "2026-12-02T18:19:59.022554Z",
       "last_successful_fetch_at": "2026-12-02T07:31:56.568161Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -182,14 +196,14 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": null
+      "refresh_error": "BudgetExceeded"
     },
     "tdcc": {
-      "status": "fresh_fetch_native_coverage_unknown",
+      "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-02T07:32:02.649765Z",
-      "last_attempt_at": "2026-12-02T07:31:48.668845Z",
+      "last_attempt_at": "2026-12-02T18:19:59.022554Z",
       "last_successful_fetch_at": "2026-12-02T07:32:02.649765Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -201,7 +215,7 @@
         "policy_completed_trading_days": null,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": null
+      "refresh_error": "BudgetExceeded"
     }
   }
 }
