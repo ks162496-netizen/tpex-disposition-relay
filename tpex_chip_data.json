@@ -2,9 +2,9 @@
   "schema_version": 1,
   "dataset": "chip_data",
   "market": "tpex",
-  "fetched_at_utc": "2026-12-04T18:41:11.634436Z",
-  "fetched_at_taipei": "2026-12-05T02:41:11.634436+08:00",
-  "last_attempt_at": "2026-12-04T18:41:02.082773+00:00",
+  "fetched_at_utc": "2026-12-07T04:22:19.887361Z",
+  "fetched_at_taipei": "2026-12-07T12:22:19.887361+08:00",
+  "last_attempt_at": "2026-12-07T04:22:16.435809+00:00",
   "source_publication_date": "UNKNOWN",
   "covered_through": "UNKNOWN",
   "stale": true,
@@ -19574,18 +19574,18 @@
       }
     ],
     "response_metadata": {
-      "etag": "\"6b12dc8d-cd760\"",
-      "last_modified": "Fri, 04 Dec 2026 15:30:21 GMT",
+      "etag": "\"6b157f8d-cd760\"",
+      "last_modified": "Sun, 06 Dec 2026 15:30:21 GMT",
       "content_type": "application/json"
     },
-    "fetched_at_utc": "2026-12-04T18:41:11.634436Z",
-    "fetched_at_taipei": "2026-12-05T02:41:11.634436+08:00",
+    "fetched_at_utc": "2026-12-07T04:22:19.887361Z",
+    "fetched_at_taipei": "2026-12-07T12:22:19.887361+08:00",
     "source_publication_date": "UNKNOWN",
     "covered_through": "UNKNOWN",
     "refresh_status": "fresh_fetch_native_coverage_unknown",
     "refresh_error": null,
-    "last_attempt_at": "2026-12-04T18:41:02.082773Z",
-    "last_successful_fetch_at": "2026-12-04T18:41:11.634436Z",
+    "last_attempt_at": "2026-12-07T04:22:16.435809Z",
+    "last_successful_fetch_at": "2026-12-07T04:22:19.887361Z",
     "stale": true
   },
   "margin": {
@@ -40871,18 +40871,18 @@
       }
     ],
     "response_metadata": {
-      "etag": "\"6b12dc7f-87347\"",
-      "last_modified": "Fri, 04 Dec 2026 15:30:07 GMT",
+      "etag": "\"6b157f7f-87347\"",
+      "last_modified": "Sun, 06 Dec 2026 15:30:07 GMT",
       "content_type": "application/json"
     },
-    "fetched_at_utc": "2026-12-04T18:41:15.227638Z",
-    "fetched_at_taipei": "2026-12-05T02:41:15.227638+08:00",
+    "fetched_at_utc": "2026-12-07T04:22:20.800566Z",
+    "fetched_at_taipei": "2026-12-07T12:22:20.800566+08:00",
     "source_publication_date": "UNKNOWN",
     "covered_through": "UNKNOWN",
     "refresh_status": "fresh_fetch_native_coverage_unknown",
     "refresh_error": null,
-    "last_attempt_at": "2026-12-04T18:41:02.082773Z",
-    "last_successful_fetch_at": "2026-12-04T18:41:15.227638Z",
+    "last_attempt_at": "2026-12-07T04:22:16.435809Z",
+    "last_successful_fetch_at": "2026-12-07T04:22:20.800566Z",
     "stale": true
   }
 }
