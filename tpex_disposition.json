@@ -4,12 +4,32 @@
   "source_name": "TPEx 上櫃處置有價證券資訊",
   "source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
   "resolved_source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
-  "fetched_at_utc": "2026-12-08T08:21:14.860903Z",
-  "fetched_at_taipei": "2026-12-08T16:21:14.860903+08:00",
-  "last_attempt_at": "2026-12-08T08:21:13.146909Z",
-  "last_successful_fetch_at": "2026-12-08T08:21:14.860903Z",
-  "source_publication_date": "2026-12-04",
+  "fetched_at_utc": "2026-12-08T11:00:15.445532Z",
+  "fetched_at_taipei": "2026-12-08T19:00:15.445532+08:00",
+  "last_attempt_at": "2026-12-08T11:00:14.255597Z",
+  "last_successful_fetch_at": "2026-12-08T11:00:15.445532Z",
+  "source_publication_date": "2026-12-08",
   "effective_periods": [
+    {
+      "security_code": "3529",
+      "from": "2026-12-09",
+      "through": "2026-12-15"
+    },
+    {
+      "security_code": "4577",
+      "from": "2026-12-09",
+      "through": "2026-12-15"
+    },
+    {
+      "security_code": "6690",
+      "from": "2026-12-09",
+      "through": "2026-12-15"
+    },
+    {
+      "security_code": "80426",
+      "from": "2026-12-09",
+      "through": "2026-12-15"
+    },
     {
       "security_code": "3441",
       "from": "2026-12-07",
@@ -77,12 +97,15 @@
   "eligibility_status": "UNKNOWN_SOURCE_ROLE_BINDING",
   "complete_response_structure": true,
   "empty_result_basis": null,
-  "record_count": 12,
+  "record_count": 16,
   "security_codes": [
     "15952",
     "3441",
+    "3529",
     "3691",
     "36913",
+    "4577",
+    "6690",
     "6870",
     "68701",
     "68702",
@@ -92,8 +115,40 @@
     "89965",
     "89966"
   ],
-  "security_code_count": 12,
+  "security_code_count": 15,
   "records": [
+    {
+      "公布日期": "1151208",
+      "證券代號": "3529",
+      "證券名稱": "力旺",
+      "處置起訖時間": "1151209~1151215",
+      "處置原因": "連續3個營業日",
+      "處置內容": "* 公布日期：115/12/08* 證券代號：3529* 證券名稱：力旺電子股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年12月9日起5個營業日(115年12月9日至115年12月15日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
+    },
+    {
+      "公布日期": "1151208",
+      "證券代號": "4577",
+      "證券名稱": "達航科技",
+      "處置起訖時間": "1151209~1151215",
+      "處置原因": "連續3個營業日",
+      "處置內容": "* 公布日期：115/12/08* 證券代號：4577* 證券名稱：達航科技股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年12月9日起5個營業日(115年12月9日至115年12月15日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
+    },
+    {
+      "公布日期": "1151208",
+      "證券代號": "6690",
+      "證券名稱": "安碁資訊",
+      "處置起訖時間": "1151209~1151215",
+      "處置原因": "連續3個營業日",
+      "處置內容": "* 公布日期：115/12/08* 證券代號：6690* 證券名稱：安碁資訊股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年12月9日起5個營業日(115年12月9日至115年12月15日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
+    },
+    {
+      "公布日期": "1151208",
+      "證券代號": "80426",
+      "證券名稱": "金山電六",
+      "處置起訖時間": "1151209~1151215",
+      "處置原因": "連續3個營業日",
+      "處置內容": "* 公布日期：115/12/08* 證券代號：80426* 證券名稱：臺灣金山電子工業股份有限公司國內第六次無擔保轉換公司債* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年12月9日起5個營業日(115年12月9日至115年12月15日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。"
+    },
     {
       "公布日期": "1151204",
       "證券代號": "3441",
@@ -198,11 +253,11 @@
   },
   "auxiliary_sources": {
     "company_profiles": {
-      "status": "fresh_fetch_native_coverage_unknown",
+      "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-08T08:21:18.301733Z",
-      "last_attempt_at": "2026-12-08T08:21:14.860903Z",
+      "last_attempt_at": "2026-12-08T11:00:15.445532Z",
       "last_successful_fetch_at": "2026-12-08T08:21:18.301733Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -214,14 +269,14 @@
         "policy_completed_trading_days": 5,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": null
+      "refresh_error": "BudgetExceeded"
     },
     "institutions": {
-      "status": "fresh_fetch_native_coverage_unknown",
+      "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-08T08:21:20.496011Z",
-      "last_attempt_at": "2026-12-08T08:21:14.860903Z",
+      "last_attempt_at": "2026-12-08T11:00:15.445532Z",
       "last_successful_fetch_at": "2026-12-08T08:21:20.496011Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -233,14 +288,14 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": null
+      "refresh_error": "BudgetExceeded"
     },
     "margin": {
-      "status": "fresh_fetch_native_coverage_unknown",
+      "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-08T08:21:26.734029Z",
-      "last_attempt_at": "2026-12-08T08:21:14.860903Z",
+      "last_attempt_at": "2026-12-08T11:00:15.445532Z",
       "last_successful_fetch_at": "2026-12-08T08:21:26.734029Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -252,14 +307,14 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": null
+      "refresh_error": "BudgetExceeded"
     },
     "tdcc": {
-      "status": "fresh_fetch_native_coverage_unknown",
+      "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-08T08:21:32.612797Z",
-      "last_attempt_at": "2026-12-08T08:21:14.860903Z",
+      "last_attempt_at": "2026-12-08T11:00:15.445532Z",
       "last_successful_fetch_at": "2026-12-08T08:21:32.612797Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -271,7 +326,7 @@
         "policy_completed_trading_days": null,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": null
+      "refresh_error": "BudgetExceeded"
     }
   }
 }
