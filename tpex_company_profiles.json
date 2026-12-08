@@ -4151,7 +4151,7 @@
     },
     {
       "SecuritiesCompanyCode": "8155",
-      "CompanyAbbreviation": "博智電子",
+      "CompanyAbbreviation": "博智",
       "SecuritiesIndustryCode": "28"
     },
     {
@@ -4501,18 +4501,18 @@
     }
   ],
   "response_metadata": {
-    "etag": "\"6b17b9cc-1086c4\"",
-    "last_modified": "Tue, 08 Dec 2026 08:03:24 GMT",
+    "etag": "\"6b182303-1086c4\"",
+    "last_modified": "Tue, 08 Dec 2026 15:32:19 GMT",
     "content_type": "application/json"
   },
-  "fetched_at_utc": "2026-12-08T08:21:18.301733Z",
-  "fetched_at_taipei": "2026-12-08T16:21:18.301733+08:00",
+  "fetched_at_utc": "2026-12-08T21:43:10.978666Z",
+  "fetched_at_taipei": "2026-12-09T05:43:10.978666+08:00",
   "source_publication_date": "UNKNOWN",
   "covered_through": "UNKNOWN",
-  "refresh_status": "stale_fallback",
-  "refresh_error": "PermanentError",
-  "last_attempt_at": "2026-12-08T18:52:32.987458Z",
-  "last_successful_fetch_at": "2026-12-08T08:21:18.301733Z",
+  "refresh_status": "fresh_fetch_native_coverage_unknown",
+  "refresh_error": null,
+  "last_attempt_at": "2026-12-08T21:43:03.594780Z",
+  "last_successful_fetch_at": "2026-12-08T21:43:10.978666Z",
   "stale": true,
   "schema_version": 1,
   "dataset": "company_profiles",
