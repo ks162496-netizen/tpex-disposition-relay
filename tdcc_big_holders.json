@@ -15011,7 +15011,7 @@
   "covered_through": "UNKNOWN",
   "refresh_status": "stale_fallback",
   "refresh_error": "BudgetExceeded",
-  "last_attempt_at": "2026-12-15T02:20:53.858752Z",
+  "last_attempt_at": "2026-12-15T07:17:18.609862Z",
   "last_successful_fetch_at": "2026-12-14T10:53:29.512773Z",
   "stale": true,
   "schema_version": 1,
