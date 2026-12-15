@@ -2,9 +2,9 @@
   "schema_version": 1,
   "dataset": "chip_data",
   "market": "tpex",
-  "fetched_at_utc": "2026-12-15T16:53:26.367727Z",
-  "fetched_at_taipei": "2026-12-16T00:53:26.367727+08:00",
-  "last_attempt_at": "2026-12-15T16:53:19.802855+00:00",
+  "fetched_at_utc": "2026-12-15T19:38:54.310357Z",
+  "fetched_at_taipei": "2026-12-16T03:38:54.310357+08:00",
+  "last_attempt_at": "2026-12-15T19:38:44.667046+00:00",
   "source_publication_date": "UNKNOWN",
   "covered_through": "UNKNOWN",
   "stale": true,
@@ -19314,14 +19314,14 @@
       "last_modified": "Tue, 15 Dec 2026 15:30:21 GMT",
       "content_type": "application/json"
     },
-    "fetched_at_utc": "2026-12-15T16:53:26.367727Z",
-    "fetched_at_taipei": "2026-12-16T00:53:26.367727+08:00",
+    "fetched_at_utc": "2026-12-15T19:38:54.310357Z",
+    "fetched_at_taipei": "2026-12-16T03:38:54.310357+08:00",
     "source_publication_date": "UNKNOWN",
     "covered_through": "UNKNOWN",
     "refresh_status": "fresh_fetch_native_coverage_unknown",
     "refresh_error": null,
-    "last_attempt_at": "2026-12-15T16:53:19.802855Z",
-    "last_successful_fetch_at": "2026-12-15T16:53:26.367727Z",
+    "last_attempt_at": "2026-12-15T19:38:44.667046Z",
+    "last_successful_fetch_at": "2026-12-15T19:38:54.310357Z",
     "stale": true
   },
   "margin": {
@@ -40749,14 +40749,14 @@
       "last_modified": "Tue, 15 Dec 2026 15:30:07 GMT",
       "content_type": "application/json"
     },
-    "fetched_at_utc": "2026-12-15T16:53:27.714682Z",
-    "fetched_at_taipei": "2026-12-16T00:53:27.714682+08:00",
+    "fetched_at_utc": "2026-12-15T19:38:55.178543Z",
+    "fetched_at_taipei": "2026-12-16T03:38:55.178543+08:00",
     "source_publication_date": "UNKNOWN",
     "covered_through": "UNKNOWN",
     "refresh_status": "fresh_fetch_native_coverage_unknown",
     "refresh_error": null,
-    "last_attempt_at": "2026-12-15T16:53:19.802855Z",
-    "last_successful_fetch_at": "2026-12-15T16:53:27.714682Z",
+    "last_attempt_at": "2026-12-15T19:38:44.667046Z",
+    "last_successful_fetch_at": "2026-12-15T19:38:55.178543Z",
     "stale": true
   }
 }
