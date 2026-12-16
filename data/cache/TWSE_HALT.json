@@ -1,8 +1,34 @@
 {
   "id": "TWSE_HALT",
   "source_date": null,
-  "fetched_at": "2026-11-12T06:04:12+08:00",
+  "fetched_at": "2026-12-17T05:55:31+08:00",
   "rows": [
-    {"code":"2314","halt":"2026-11-10","resume":"2026-11-11"}
+    {"code":"030131","halt":"2026-12-16","resume":null},
+    {"code":"030197","halt":"2026-12-16","resume":null},
+    {"code":"030198","halt":"2026-12-16","resume":null},
+    {"code":"030199","halt":"2026-12-16","resume":null},
+    {"code":"030302","halt":"2026-12-16","resume":null},
+    {"code":"030303","halt":"2026-12-16","resume":null},
+    {"code":"030342","halt":"2026-12-16","resume":null},
+    {"code":"030526","halt":"2026-12-16","resume":null},
+    {"code":"030568","halt":"2026-12-16","resume":null},
+    {"code":"030572","halt":"2026-12-16","resume":null},
+    {"code":"030577","halt":"2026-12-16","resume":null},
+    {"code":"042527","halt":"2026-12-16","resume":null},
+    {"code":"042528","halt":"2026-12-16","resume":null},
+    {"code":"042670","halt":"2026-12-16","resume":null},
+    {"code":"044408","halt":"2026-12-16","resume":null},
+    {"code":"045143","halt":"2026-12-16","resume":null},
+    {"code":"046516","halt":"2026-12-16","resume":null},
+    {"code":"046578","halt":"2026-12-16","resume":null},
+    {"code":"046582","halt":"2026-12-16","resume":null},
+    {"code":"046777","halt":"2026-12-16","resume":null},
+    {"code":"046852","halt":"2026-12-16","resume":null},
+    {"code":"046935","halt":"2026-12-16","resume":null},
+    {"code":"047017","halt":"2026-12-16","resume":null},
+    {"code":"047075","halt":"2026-12-16","resume":null},
+    {"code":"04789T","halt":"2026-12-16","resume":null},
+    {"code":"04790T","halt":"2026-12-16","resume":null},
+    {"code":"6957","halt":"2026-12-16","resume":null}
   ]
 }
