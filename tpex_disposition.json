@@ -4,12 +4,22 @@
   "source_name": "TPEx 上櫃處置有價證券資訊",
   "source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
   "resolved_source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
-  "fetched_at_utc": "2026-12-17T03:21:53.409750Z",
-  "fetched_at_taipei": "2026-12-17T11:21:53.409750+08:00",
-  "last_attempt_at": "2026-12-17T03:21:24.484694Z",
-  "last_successful_fetch_at": "2026-12-17T03:21:53.409750Z",
-  "source_publication_date": "2026-12-16",
+  "fetched_at_utc": "2026-12-17T13:34:23.910192Z",
+  "fetched_at_taipei": "2026-12-17T21:34:23.910192+08:00",
+  "last_attempt_at": "2026-12-17T13:34:19.930833Z",
+  "last_successful_fetch_at": "2026-12-17T13:34:23.910192Z",
+  "source_publication_date": "2026-12-17",
   "effective_periods": [
+    {
+      "security_code": "6241",
+      "from": "2026-12-18",
+      "through": "2026-12-24"
+    },
+    {
+      "security_code": "7717",
+      "from": "2026-12-18",
+      "through": "2026-12-29"
+    },
     {
       "security_code": "3564",
       "from": "2026-12-17",
@@ -122,7 +132,7 @@
   "eligibility_status": "UNKNOWN_SOURCE_ROLE_BINDING",
   "complete_response_structure": true,
   "empty_result_basis": null,
-  "record_count": 21,
+  "record_count": 23,
   "security_codes": [
     "1799",
     "3529",
@@ -130,6 +140,7 @@
     "35642",
     "4174",
     "5490",
+    "6241",
     "6245",
     "6274",
     "62746",
@@ -139,13 +150,30 @@
     "710204",
     "711809",
     "729186",
+    "7717",
     "8155",
     "81551",
     "81552",
     "81553"
   ],
-  "security_code_count": 19,
+  "security_code_count": 21,
   "records": [
+    {
+      "公布日期": "1151217",
+      "證券代號": "6241",
+      "證券名稱": "鑫永洋",
+      "處置起訖時間": "1151218~1151224",
+      "處置原因": "連續3個營業日",
+      "處置內容": "* 公布日期：115/12/17* 證券代號：6241* 證券名稱：鑫永洋科技股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年12月18日起5個營業日(115年12月18日至115年12月24日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
+    },
+    {
+      "公布日期": "1151217",
+      "證券代號": "7717",
+      "證券名稱": "萊德光電-KY",
+      "處置起訖時間": "1151218~1151229",
+      "處置原因": "連續5個營業日及沖銷標準",
+      "處置內容": "* 公布日期：115/12/17* 證券代號：7717* 證券名稱：英屬開曼群島商萊德光電(股)公司* 處置原因：連續5個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置，且該連續期間曾達沖銷標準。* 處置起訖期間：自115年12月18日起7個營業日(115年12月18日至115年12月29日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
+    },
     {
       "公布日期": "1151216",
       "證券代號": "3564",
@@ -325,9 +353,9 @@
       "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-17T03:21:55.546305Z",
-      "last_attempt_at": "2026-12-17T03:21:53.409750Z",
-      "last_successful_fetch_at": "2026-12-17T03:21:55.546305Z",
+      "source_fetched_at_utc": "2026-12-17T13:34:30.837500Z",
+      "last_attempt_at": "2026-12-17T13:34:23.910192Z",
+      "last_successful_fetch_at": "2026-12-17T13:34:30.837500Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -345,7 +373,7 @@
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-16T19:46:02.790741Z",
-      "last_attempt_at": "2026-12-17T03:21:53.409750Z",
+      "last_attempt_at": "2026-12-17T13:34:23.910192Z",
       "last_successful_fetch_at": "2026-12-16T19:46:02.790741Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -364,7 +392,7 @@
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-16T19:46:04.140862Z",
-      "last_attempt_at": "2026-12-17T03:21:53.409750Z",
+      "last_attempt_at": "2026-12-17T13:34:23.910192Z",
       "last_successful_fetch_at": "2026-12-16T19:46:04.140862Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -383,7 +411,7 @@
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-16T19:46:10.701338Z",
-      "last_attempt_at": "2026-12-17T03:21:53.409750Z",
+      "last_attempt_at": "2026-12-17T13:34:23.910192Z",
       "last_successful_fetch_at": "2026-12-16T19:46:10.701338Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
