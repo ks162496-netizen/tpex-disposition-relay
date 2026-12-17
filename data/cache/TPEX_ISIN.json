@@ -1,7 +1,7 @@
 {
   "id": "TPEX_ISIN",
   "source_date": null,
-  "fetched_at": "2026-12-01T06:52:55+08:00",
+  "fetched_at": "2026-12-18T00:01:33+08:00",
   "rows": [
     {"code":"1240","industry":"農業科技業","name":"茂生農經"},
     {"code":"1259","industry":"觀光餐旅","name":"安心"},
@@ -320,6 +320,7 @@
     {"code":"4558","industry":"電機機械","name":"寶緯"},
     {"code":"4561","industry":"電機機械","name":"健椿"},
     {"code":"4563","industry":"電機機械","name":"百德"},
+    {"code":"4565","industry":"電機機械","name":"宏偉"},
     {"code":"4568","industry":"電機機械","name":"科際精密"},
     {"code":"4577","industry":"其他電子業","name":"達航科技"},
     {"code":"4580","industry":"電機機械","name":"捷流閥業"},
@@ -774,6 +775,7 @@
     {"code":"7782","industry":"居家生活","name":"光速火箭"},
     {"code":"7792","industry":"其他電子業","name":"安葆"},
     {"code":"7794","industry":"居家生活","name":"宏碁智新"},
+    {"code":"7801","industry":"資訊服務業","name":"華芸科技"},
     {"code":"7805","industry":"數位雲端","name":"威聯通"},
     {"code":"7806","industry":"食品工業","name":"精華生醫"},
     {"code":"7810","industry":"半導體業","name":"捷創科技"},
@@ -788,6 +790,7 @@
     {"code":"7848","industry":"其他電子業","name":"騏億鑫"},
     {"code":"7856","industry":"半導體業","name":"漢測"},
     {"code":"7869","industry":"電機機械","name":"宏于電機"},
+    {"code":"7872","industry":"半導體業","name":"登豐"},
     {"code":"7889","industry":"食品工業","name":"騰勢"},
     {"code":"8024","industry":"半導體業","name":"佑華"},
     {"code":"8027","industry":"電機機械","name":"鈦昇"},
