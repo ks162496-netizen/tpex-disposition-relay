@@ -4,10 +4,10 @@
   "source_name": "TPEx 上櫃處置有價證券資訊",
   "source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
   "resolved_source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
-  "fetched_at_utc": "2026-12-18T02:31:07.801158Z",
-  "fetched_at_taipei": "2026-12-18T10:31:07.801158+08:00",
-  "last_attempt_at": "2026-12-18T02:31:05.982193Z",
-  "last_successful_fetch_at": "2026-12-18T02:31:07.801158Z",
+  "fetched_at_utc": "2026-12-18T05:37:21.792128Z",
+  "fetched_at_taipei": "2026-12-18T13:37:21.792128+08:00",
+  "last_attempt_at": "2026-12-18T05:36:54.341767Z",
+  "last_successful_fetch_at": "2026-12-18T05:37:21.792128Z",
   "source_publication_date": "2026-12-17",
   "effective_periods": [
     {
@@ -295,12 +295,12 @@
   },
   "auxiliary_sources": {
     "company_profiles": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-17T13:34:30.837500Z",
-      "last_attempt_at": "2026-12-18T02:31:07.801158Z",
-      "last_successful_fetch_at": "2026-12-17T13:34:30.837500Z",
+      "source_fetched_at_utc": "2026-12-18T05:37:27.259105Z",
+      "last_attempt_at": "2026-12-18T05:37:21.792128Z",
+      "last_successful_fetch_at": "2026-12-18T05:37:27.259105Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -311,14 +311,14 @@
         "policy_completed_trading_days": 5,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     },
     "institutions": {
       "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-16T19:46:02.790741Z",
-      "last_attempt_at": "2026-12-18T02:31:07.801158Z",
+      "last_attempt_at": "2026-12-18T05:37:21.792128Z",
       "last_successful_fetch_at": "2026-12-16T19:46:02.790741Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -337,7 +337,7 @@
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-16T19:46:04.140862Z",
-      "last_attempt_at": "2026-12-18T02:31:07.801158Z",
+      "last_attempt_at": "2026-12-18T05:37:21.792128Z",
       "last_successful_fetch_at": "2026-12-16T19:46:04.140862Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -356,7 +356,7 @@
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-16T19:46:10.701338Z",
-      "last_attempt_at": "2026-12-18T02:31:07.801158Z",
+      "last_attempt_at": "2026-12-18T05:37:21.792128Z",
       "last_successful_fetch_at": "2026-12-16T19:46:10.701338Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
