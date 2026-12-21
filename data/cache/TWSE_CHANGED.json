@@ -1,11 +1,10 @@
 {
   "id": "TWSE_CHANGED",
   "source_date": null,
-  "fetched_at": "2026-11-06T03:01:35+08:00",
+  "fetched_at": "2026-12-21T09:32:48+08:00",
   "rows": [
     {"code":"1213"},
     {"code":"1538"},
-    {"code":"2314"},
     {"code":"2321"},
     {"code":"2424"},
     {"code":"3593"},
