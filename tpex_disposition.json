@@ -4,10 +4,10 @@
   "source_name": "TPEx 上櫃處置有價證券資訊",
   "source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
   "resolved_source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
-  "fetched_at_utc": "2026-12-22T03:59:28.119683Z",
-  "fetched_at_taipei": "2026-12-22T11:59:28.119683+08:00",
-  "last_attempt_at": "2026-12-22T03:59:27.767405Z",
-  "last_successful_fetch_at": "2026-12-22T03:59:28.119683Z",
+  "fetched_at_utc": "2026-12-22T06:50:32.342459Z",
+  "fetched_at_taipei": "2026-12-22T14:50:32.342459+08:00",
+  "last_attempt_at": "2026-12-22T06:50:18.517914Z",
+  "last_successful_fetch_at": "2026-12-22T06:50:32.342459Z",
   "source_publication_date": "2026-12-21",
   "effective_periods": [
     {
@@ -202,7 +202,7 @@
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-21T19:39:43.997179Z",
-      "last_attempt_at": "2026-12-22T03:59:28.119683Z",
+      "last_attempt_at": "2026-12-22T06:50:32.342459Z",
       "last_successful_fetch_at": "2026-12-21T19:39:43.997179Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -214,15 +214,15 @@
         "policy_completed_trading_days": 5,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": "PermanentError"
     },
     "institutions": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-21T19:39:46.904047Z",
-      "last_attempt_at": "2026-12-22T03:59:28.119683Z",
-      "last_successful_fetch_at": "2026-12-21T19:39:46.904047Z",
+      "source_fetched_at_utc": "2026-12-22T06:50:50.078661Z",
+      "last_attempt_at": "2026-12-22T06:50:32.342459Z",
+      "last_successful_fetch_at": "2026-12-22T06:50:50.078661Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -233,15 +233,15 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     },
     "margin": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-21T19:39:49.309079Z",
-      "last_attempt_at": "2026-12-22T03:59:28.119683Z",
-      "last_successful_fetch_at": "2026-12-21T19:39:49.309079Z",
+      "source_fetched_at_utc": "2026-12-22T06:50:52.385303Z",
+      "last_attempt_at": "2026-12-22T06:50:32.342459Z",
+      "last_successful_fetch_at": "2026-12-22T06:50:52.385303Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -252,15 +252,15 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     },
     "tdcc": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-21T19:39:54.103874Z",
-      "last_attempt_at": "2026-12-22T03:59:28.119683Z",
-      "last_successful_fetch_at": "2026-12-21T19:39:54.103874Z",
+      "source_fetched_at_utc": "2026-12-22T06:50:56.779414Z",
+      "last_attempt_at": "2026-12-22T06:50:32.342459Z",
+      "last_successful_fetch_at": "2026-12-22T06:50:56.779414Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -271,7 +271,7 @@
         "policy_completed_trading_days": null,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     }
   }
 }

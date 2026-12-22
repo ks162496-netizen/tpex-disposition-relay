@@ -2,9 +2,9 @@
   "schema_version": 1,
   "dataset": "chip_data",
   "market": "tpex",
-  "fetched_at_utc": "2026-12-21T19:39:46.904047Z",
-  "fetched_at_taipei": "2026-12-22T03:39:46.904047+08:00",
-  "last_attempt_at": "2026-12-22T03:59:28.119683+00:00",
+  "fetched_at_utc": "2026-12-22T06:50:50.078661Z",
+  "fetched_at_taipei": "2026-12-22T14:50:50.078661+08:00",
+  "last_attempt_at": "2026-12-22T06:50:32.342459+00:00",
   "source_publication_date": "UNKNOWN",
   "covered_through": "UNKNOWN",
   "stale": true,
@@ -19618,18 +19618,18 @@
       }
     ],
     "response_metadata": {
-      "etag": "\"6b29460f-cda66\"",
-      "last_modified": "Mon, 21 Dec 2026 15:30:23 GMT",
+      "etag": "\"6b2a11f7-cda66\"",
+      "last_modified": "Tue, 22 Dec 2026 06:00:23 GMT",
       "content_type": "application/json"
     },
-    "fetched_at_utc": "2026-12-21T19:39:46.904047Z",
-    "fetched_at_taipei": "2026-12-22T03:39:46.904047+08:00",
+    "fetched_at_utc": "2026-12-22T06:50:50.078661Z",
+    "fetched_at_taipei": "2026-12-22T14:50:50.078661+08:00",
     "source_publication_date": "UNKNOWN",
     "covered_through": "UNKNOWN",
-    "refresh_status": "stale_fallback",
-    "refresh_error": "BudgetExceeded",
-    "last_attempt_at": "2026-12-22T03:59:28.119683Z",
-    "last_successful_fetch_at": "2026-12-21T19:39:46.904047Z",
+    "refresh_status": "fresh_fetch_native_coverage_unknown",
+    "refresh_error": null,
+    "last_attempt_at": "2026-12-22T06:50:32.342459Z",
+    "last_successful_fetch_at": "2026-12-22T06:50:50.078661Z",
     "stale": true
   },
   "margin": {
@@ -41030,18 +41030,18 @@
       }
     ],
     "response_metadata": {
-      "etag": "\"6b294600-87f2e\"",
-      "last_modified": "Mon, 21 Dec 2026 15:30:08 GMT",
+      "etag": "\"6b2a11e8-87f2e\"",
+      "last_modified": "Tue, 22 Dec 2026 06:00:08 GMT",
       "content_type": "application/json"
     },
-    "fetched_at_utc": "2026-12-21T19:39:49.309079Z",
-    "fetched_at_taipei": "2026-12-22T03:39:49.309079+08:00",
+    "fetched_at_utc": "2026-12-22T06:50:52.385303Z",
+    "fetched_at_taipei": "2026-12-22T14:50:52.385303+08:00",
     "source_publication_date": "UNKNOWN",
     "covered_through": "UNKNOWN",
-    "refresh_status": "stale_fallback",
-    "refresh_error": "BudgetExceeded",
-    "last_attempt_at": "2026-12-22T03:59:28.119683Z",
-    "last_successful_fetch_at": "2026-12-21T19:39:49.309079Z",
+    "refresh_status": "fresh_fetch_native_coverage_unknown",
+    "refresh_error": null,
+    "last_attempt_at": "2026-12-22T06:50:32.342459Z",
+    "last_successful_fetch_at": "2026-12-22T06:50:52.385303Z",
     "stale": true
   }
 }
