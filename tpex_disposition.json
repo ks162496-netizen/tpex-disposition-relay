@@ -4,12 +4,27 @@
   "source_name": "TPEx 上櫃處置有價證券資訊",
   "source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
   "resolved_source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
-  "fetched_at_utc": "2026-12-22T06:50:32.342459Z",
-  "fetched_at_taipei": "2026-12-22T14:50:32.342459+08:00",
-  "last_attempt_at": "2026-12-22T06:50:18.517914Z",
-  "last_successful_fetch_at": "2026-12-22T06:50:32.342459Z",
-  "source_publication_date": "2026-12-21",
+  "fetched_at_utc": "2026-12-22T14:26:18.253926Z",
+  "fetched_at_taipei": "2026-12-22T22:26:18.253926+08:00",
+  "last_attempt_at": "2026-12-22T14:26:15.177207Z",
+  "last_successful_fetch_at": "2026-12-22T14:26:18.253926Z",
+  "source_publication_date": "2026-12-22",
   "effective_periods": [
+    {
+      "security_code": "4198",
+      "from": "2026-12-23",
+      "through": "2026-12-30"
+    },
+    {
+      "security_code": "41981",
+      "from": "2026-12-23",
+      "through": "2026-12-30"
+    },
+    {
+      "security_code": "6241",
+      "from": "2026-12-23",
+      "through": "2026-12-30"
+    },
     {
       "security_code": "6590",
       "from": "2026-12-22",
@@ -77,10 +92,12 @@
   "eligibility_status": "UNKNOWN_SOURCE_ROLE_BINDING",
   "complete_response_structure": true,
   "empty_result_basis": null,
-  "record_count": 12,
+  "record_count": 15,
   "security_codes": [
     "3564",
     "35642",
+    "4198",
+    "41981",
     "6241",
     "6274",
     "62746",
@@ -92,8 +109,32 @@
     "8272",
     "8932"
   ],
-  "security_code_count": 12,
+  "security_code_count": 14,
   "records": [
+    {
+      "公布日期": "1151222",
+      "證券代號": "4198",
+      "證券名稱": "欣大健康",
+      "處置起訖時間": "1151223~1151230",
+      "處置原因": "連續3個營業日",
+      "處置內容": "* 公布日期：115/12/22* 證券代號：4198* 證券名稱：欣大健康投資控股股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年12月23日起5個營業日(115年12月23日至115年12月30日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。"
+    },
+    {
+      "公布日期": "1151222",
+      "證券代號": "41981",
+      "證券名稱": "欣大健康一",
+      "處置起訖時間": "1151223~1151230",
+      "處置原因": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "處置內容": "* 公布日期：115/12/22* 證券代號：41981* 證券名稱：欣大健康投資控股股份有限公司國內第一次有擔保轉換公司債* 處置原因：該轉換公司債之標的證券上櫃股票欣大健康投資控股股份有限公司(代號：4198)經本中心發布處置* 處置起訖期間：自115年12月23日起5個營業日(115年12月23日至115年12月30日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。"
+    },
+    {
+      "公布日期": "1151222",
+      "證券代號": "6241",
+      "證券名稱": "鑫永洋",
+      "處置起訖時間": "1151223~1151230",
+      "處置原因": "連續3個營業日",
+      "處置內容": "* 公布日期：115/12/22* 證券代號：6241* 證券名稱：鑫永洋科技股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年12月23日起5個營業日(115年12月23日至115年12月30日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
+    },
     {
       "公布日期": "1151221",
       "證券代號": "6590",
@@ -202,7 +243,7 @@
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-21T19:39:43.997179Z",
-      "last_attempt_at": "2026-12-22T06:50:32.342459Z",
+      "last_attempt_at": "2026-12-22T14:26:18.253926Z",
       "last_successful_fetch_at": "2026-12-21T19:39:43.997179Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -214,14 +255,14 @@
         "policy_completed_trading_days": 5,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "PermanentError"
+      "refresh_error": "BudgetExceeded"
     },
     "institutions": {
-      "status": "fresh_fetch_native_coverage_unknown",
+      "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-22T06:50:50.078661Z",
-      "last_attempt_at": "2026-12-22T06:50:32.342459Z",
+      "last_attempt_at": "2026-12-22T14:26:18.253926Z",
       "last_successful_fetch_at": "2026-12-22T06:50:50.078661Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -233,14 +274,14 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": null
+      "refresh_error": "BudgetExceeded"
     },
     "margin": {
-      "status": "fresh_fetch_native_coverage_unknown",
+      "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-22T06:50:52.385303Z",
-      "last_attempt_at": "2026-12-22T06:50:32.342459Z",
+      "last_attempt_at": "2026-12-22T14:26:18.253926Z",
       "last_successful_fetch_at": "2026-12-22T06:50:52.385303Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -252,14 +293,14 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": null
+      "refresh_error": "BudgetExceeded"
     },
     "tdcc": {
-      "status": "fresh_fetch_native_coverage_unknown",
+      "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-22T06:50:56.779414Z",
-      "last_attempt_at": "2026-12-22T06:50:32.342459Z",
+      "last_attempt_at": "2026-12-22T14:26:18.253926Z",
       "last_successful_fetch_at": "2026-12-22T06:50:56.779414Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -271,7 +312,7 @@
         "policy_completed_trading_days": null,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": null
+      "refresh_error": "BudgetExceeded"
     }
   }
 }
