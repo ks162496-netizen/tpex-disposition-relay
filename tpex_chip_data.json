@@ -4,7 +4,7 @@
   "market": "tpex",
   "fetched_at_utc": "2026-12-22T17:22:13.348464Z",
   "fetched_at_taipei": "2026-12-23T01:22:13.348464+08:00",
-  "last_attempt_at": "2026-12-23T03:26:54.548177+00:00",
+  "last_attempt_at": "2026-12-23T06:14:27.173925+00:00",
   "source_publication_date": "UNKNOWN",
   "covered_through": "UNKNOWN",
   "stale": true,
@@ -19144,7 +19144,7 @@
     "covered_through": "UNKNOWN",
     "refresh_status": "stale_fallback",
     "refresh_error": "BudgetExceeded",
-    "last_attempt_at": "2026-12-23T03:26:54.548177Z",
+    "last_attempt_at": "2026-12-23T06:14:27.173925Z",
     "last_successful_fetch_at": "2026-12-22T17:22:13.348464Z",
     "stale": true
   },
@@ -40556,7 +40556,7 @@
     "covered_through": "UNKNOWN",
     "refresh_status": "stale_fallback",
     "refresh_error": "BudgetExceeded",
-    "last_attempt_at": "2026-12-23T03:26:54.548177Z",
+    "last_attempt_at": "2026-12-23T06:14:27.173925Z",
     "last_successful_fetch_at": "2026-12-22T17:22:19.616881Z",
     "stale": true
   }
