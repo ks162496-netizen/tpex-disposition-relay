@@ -4,10 +4,10 @@
   "source_name": "TPEx 上櫃處置有價證券資訊",
   "source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
   "resolved_source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
-  "fetched_at_utc": "2026-12-23T14:07:58.888135Z",
-  "fetched_at_taipei": "2026-12-23T22:07:58.888135+08:00",
-  "last_attempt_at": "2026-12-23T14:07:51.770766Z",
-  "last_successful_fetch_at": "2026-12-23T14:07:58.888135Z",
+  "fetched_at_utc": "2026-12-23T16:59:42.854014Z",
+  "fetched_at_taipei": "2026-12-24T00:59:42.854014+08:00",
+  "last_attempt_at": "2026-12-23T16:59:42.328622Z",
+  "last_successful_fetch_at": "2026-12-23T16:59:42.854014Z",
   "source_publication_date": "2026-12-23",
   "effective_periods": [
     {
@@ -69,21 +69,6 @@
       "security_code": "35642",
       "from": "2026-12-17",
       "through": "2026-12-28"
-    },
-    {
-      "security_code": "6423",
-      "from": "2026-12-17",
-      "through": "2026-12-23"
-    },
-    {
-      "security_code": "711809",
-      "from": "2026-12-17",
-      "through": "2026-12-23"
-    },
-    {
-      "security_code": "729186",
-      "from": "2026-12-17",
-      "through": "2026-12-23"
     }
   ],
   "covered_through": "UNKNOWN",
@@ -92,7 +77,7 @@
   "eligibility_status": "UNKNOWN_SOURCE_ROLE_BINDING",
   "complete_response_structure": true,
   "empty_result_basis": null,
-  "record_count": 15,
+  "record_count": 12,
   "security_codes": [
     "3259",
     "3564",
@@ -100,16 +85,13 @@
     "4198",
     "41981",
     "6241",
-    "6423",
     "6590",
-    "711809",
-    "729186",
     "7717",
     "7819",
     "8272",
     "8932"
   ],
-  "security_code_count": 14,
+  "security_code_count": 11,
   "records": [
     {
       "公布日期": "1151223",
@@ -206,30 +188,6 @@
       "處置起訖時間": "1151217~1151228",
       "處置原因": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
       "處置內容": "* 公布日期：115/12/16* 證券代號：35642* 證券名稱：其陽科技股份有限公司國內第二次無擔保轉換公司債* 處置原因：該轉換公司債之標的證券上櫃股票其陽科技股份有限公司(代號：3564)經本中心發布處置* 處置起訖期間：自115年12月17日起7個營業日(115年12月17日至115年12月28日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。"
-    },
-    {
-      "公布日期": "1151216",
-      "證券代號": "6423",
-      "證券名稱": "億而得",
-      "處置起訖時間": "1151217~1151223",
-      "處置原因": "連續3個營業日",
-      "處置內容": "* 公布日期：115/12/16* 證券代號：6423* 證券名稱：億而得微電子股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年12月17日起5個營業日(115年12月17日至115年12月23日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
-    },
-    {
-      "公布日期": "1151216",
-      "證券代號": "711809",
-      "證券名稱": "聖暉*永豐64購02",
-      "處置起訖時間": "1151217~1151223",
-      "處置原因": "連續3個營業日",
-      "處置內容": "* 公布日期：115/12/16* 證券代號：711809* 證券名稱：聖暉*永豐64購02* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年12月17日起5個營業日(115年12月17日至115年12月23日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。"
-    },
-    {
-      "公布日期": "1151216",
-      "證券代號": "729186",
-      "證券名稱": "華星光統一61購01",
-      "處置起訖時間": "1151217~1151223",
-      "處置原因": "連續3個營業日",
-      "處置內容": "* 公布日期：115/12/16* 證券代號：729186* 證券名稱：華星光統一61購01* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年12月17日起5個營業日(115年12月17日至115年12月23日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。"
     }
   ],
   "response_metadata": {
@@ -239,12 +197,12 @@
   },
   "auxiliary_sources": {
     "company_profiles": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-22T17:22:09.786293Z",
-      "last_attempt_at": "2026-12-23T14:07:58.888135Z",
-      "last_successful_fetch_at": "2026-12-22T17:22:09.786293Z",
+      "source_fetched_at_utc": "2026-12-23T16:59:47.097177Z",
+      "last_attempt_at": "2026-12-23T16:59:42.854014Z",
+      "last_successful_fetch_at": "2026-12-23T16:59:47.097177Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -255,14 +213,14 @@
         "policy_completed_trading_days": 5,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     },
     "institutions": {
       "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-22T17:22:13.348464Z",
-      "last_attempt_at": "2026-12-23T14:07:58.888135Z",
+      "last_attempt_at": "2026-12-23T16:59:42.854014Z",
       "last_successful_fetch_at": "2026-12-22T17:22:13.348464Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -274,15 +232,15 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": "PermanentError"
     },
     "margin": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-22T17:22:19.616881Z",
-      "last_attempt_at": "2026-12-23T14:07:58.888135Z",
-      "last_successful_fetch_at": "2026-12-22T17:22:19.616881Z",
+      "source_fetched_at_utc": "2026-12-23T17:00:11.076579Z",
+      "last_attempt_at": "2026-12-23T16:59:42.854014Z",
+      "last_successful_fetch_at": "2026-12-23T17:00:11.076579Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -293,14 +251,14 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     },
     "tdcc": {
       "status": "stale_fallback",
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-22T17:22:25.696821Z",
-      "last_attempt_at": "2026-12-23T14:07:58.888135Z",
+      "last_attempt_at": "2026-12-23T16:59:42.854014Z",
       "last_successful_fetch_at": "2026-12-22T17:22:25.696821Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
