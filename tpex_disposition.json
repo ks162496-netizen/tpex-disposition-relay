@@ -4,12 +4,22 @@
   "source_name": "TPEx 上櫃處置有價證券資訊",
   "source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
   "resolved_source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
-  "fetched_at_utc": "2026-12-23T06:14:27.173925Z",
-  "fetched_at_taipei": "2026-12-23T14:14:27.173925+08:00",
-  "last_attempt_at": "2026-12-23T06:14:22.263537Z",
-  "last_successful_fetch_at": "2026-12-23T06:14:27.173925Z",
-  "source_publication_date": "2026-12-22",
+  "fetched_at_utc": "2026-12-23T14:07:58.888135Z",
+  "fetched_at_taipei": "2026-12-23T22:07:58.888135+08:00",
+  "last_attempt_at": "2026-12-23T14:07:51.770766Z",
+  "last_successful_fetch_at": "2026-12-23T14:07:58.888135Z",
+  "source_publication_date": "2026-12-23",
   "effective_periods": [
+    {
+      "security_code": "3259",
+      "from": "2026-12-24",
+      "through": "2026-12-31"
+    },
+    {
+      "security_code": "7819",
+      "from": "2026-12-24",
+      "through": "2026-12-31"
+    },
     {
       "security_code": "4198",
       "from": "2026-12-23",
@@ -82,8 +92,9 @@
   "eligibility_status": "UNKNOWN_SOURCE_ROLE_BINDING",
   "complete_response_structure": true,
   "empty_result_basis": null,
-  "record_count": 13,
+  "record_count": 15,
   "security_codes": [
+    "3259",
     "3564",
     "35642",
     "4198",
@@ -94,11 +105,28 @@
     "711809",
     "729186",
     "7717",
+    "7819",
     "8272",
     "8932"
   ],
-  "security_code_count": 12,
+  "security_code_count": 14,
   "records": [
+    {
+      "公布日期": "1151223",
+      "證券代號": "3259",
+      "證券名稱": "鑫創",
+      "處置起訖時間": "1151224~1151231",
+      "處置原因": "連續3個營業日",
+      "處置內容": "* 公布日期：115/12/23* 證券代號：3259* 證券名稱：鑫創科技股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年12月24日起5個營業日(115年12月24日至115年12月31日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每25分鐘撮合一次)；(2)依本中心業務規則第12條規定，證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。"
+    },
+    {
+      "公布日期": "1151223",
+      "證券代號": "7819",
+      "證券名稱": "精誠金融",
+      "處置起訖時間": "1151224~1151231",
+      "處置原因": "連續3個營業日",
+      "處置內容": "* 公布日期：115/12/23* 證券代號：7819* 證券名稱：精誠金融科技股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年12月24日起5個營業日(115年12月24日至115年12月31日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
+    },
     {
       "公布日期": "1151222",
       "證券代號": "4198",
@@ -215,7 +243,7 @@
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-22T17:22:09.786293Z",
-      "last_attempt_at": "2026-12-23T06:14:27.173925Z",
+      "last_attempt_at": "2026-12-23T14:07:58.888135Z",
       "last_successful_fetch_at": "2026-12-22T17:22:09.786293Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -234,7 +262,7 @@
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-22T17:22:13.348464Z",
-      "last_attempt_at": "2026-12-23T06:14:27.173925Z",
+      "last_attempt_at": "2026-12-23T14:07:58.888135Z",
       "last_successful_fetch_at": "2026-12-22T17:22:13.348464Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -253,7 +281,7 @@
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-22T17:22:19.616881Z",
-      "last_attempt_at": "2026-12-23T06:14:27.173925Z",
+      "last_attempt_at": "2026-12-23T14:07:58.888135Z",
       "last_successful_fetch_at": "2026-12-22T17:22:19.616881Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
@@ -272,7 +300,7 @@
       "stale": true,
       "published": true,
       "source_fetched_at_utc": "2026-12-22T17:22:25.696821Z",
-      "last_attempt_at": "2026-12-23T06:14:27.173925Z",
+      "last_attempt_at": "2026-12-23T14:07:58.888135Z",
       "last_successful_fetch_at": "2026-12-22T17:22:25.696821Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
