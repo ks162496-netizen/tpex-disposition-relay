@@ -1,22 +1,22 @@
-[03:41:57] build_pool start, run_reason=schedule 40 13 * * 1-5
-[03:41:58] TWSE_HOLIDAY: fresh, 29 rows, source_date 2027-12-31
-[03:41:58] target=2026-12-24 data_date=2026-12-23
-[03:42:00] TWSE_COMPANY: fresh, 1101 rows, source_date 2026-12-22
-[03:42:02] TWSE_DAILY: fresh, 1130 rows, source_date 2026-12-22
-[03:42:02] TWSE_CHANGED: fresh, 9 rows, source_date None
-[03:42:03] TPEX_ISIN: fresh, 903 rows, source_date None
-[03:42:03] TWSE_DISPOSITION: fresh, 4 rows, source_date None
-[03:42:04] TWSE_HALT: fresh, 27 rows, source_date None
-[03:42:05] TWSE_DAYTRADE: fresh, 1259 rows, source_date 2026-12-23
-[03:42:10] TWSE_DAILY: fresh from www.twse.com.tw for 2026-12-23, 1129 rows
-[03:42:15] TWSE_DAYTRADE: fresh from www.twse.com.tw for 2026-12-24, 1259 rows
-[03:43:22] TPEX_COMPANY: fresh, 903 rows, source_date 2026-12-23
-[03:43:33] TPEX_DAILY: fresh, 901 rows, source_date 2026-12-23
-[03:43:34] TPEX_STATUS: fresh, 21 rows, source_date 2026-12-23
-[03:43:34] TPEX_DISPOSITION: fresh, 15 rows, source_date None
-[03:43:35] TPEX_HALT: fresh, 382 rows, source_date None
-[03:43:35] TPEX_DAYTRADE: fresh list for 2026-12-24, 860 rows
-[03:43:40] TWSE_MARGIN: fresh for 2026-12-23, 1072 rows
-[03:43:40] TPEX_MARGIN: fresh for 2026-12-23, 814 rows
-[03:43:40] members=525 by_market={'TWSE': 353, 'TPEX': 172} excluded={'disposition': 6, 'low_volume': 848, 'no_company_profile': 1, 'no_quote': 4, 'not_common_stock': 39, 'not_daytrade_listed': 13, 'price_out_of_range': 598}
-[03:43:40] wrote pool/2026-12-24.json and pool/latest.json
+[04:47:03] build_pool start, run_reason=schedule 20 15 * * 1-5
+[04:47:04] TWSE_HOLIDAY: fresh, 29 rows, source_date 2027-12-31
+[04:47:04] target=2026-12-24 data_date=2026-12-23
+[04:47:06] TWSE_COMPANY: fresh, 1101 rows, source_date 2026-12-22
+[04:47:08] TPEX_ISIN: fresh, 903 rows, source_date None
+[04:47:08] TWSE_DAILY: fresh, 1130 rows, source_date 2026-12-22
+[04:47:09] TWSE_CHANGED: fresh, 9 rows, source_date None
+[04:47:09] TPEX_COMPANY: fresh, 903 rows, source_date 2026-12-23
+[04:47:10] TWSE_DISPOSITION: fresh, 4 rows, source_date None
+[04:47:10] TWSE_HALT: fresh, 27 rows, source_date None
+[04:47:12] TWSE_DAYTRADE: fresh, 1259 rows, source_date 2026-12-23
+[04:47:17] TWSE_DAILY: fresh from www.twse.com.tw for 2026-12-23, 1129 rows
+[04:47:21] TPEX_DAILY: fresh, 901 rows, source_date 2026-12-23
+[04:47:21] TWSE_DAYTRADE: fresh from www.twse.com.tw for 2026-12-24, 1259 rows
+[04:47:21] TPEX_STATUS: fresh, 21 rows, source_date 2026-12-23
+[04:47:22] TPEX_DISPOSITION: fresh, 15 rows, source_date None
+[04:47:23] TPEX_HALT: fresh, 382 rows, source_date None
+[04:47:24] TPEX_DAYTRADE: fresh list for 2026-12-24, 860 rows
+[04:47:28] TWSE_MARGIN: fresh for 2026-12-23, 1072 rows
+[04:47:29] TPEX_MARGIN: fresh for 2026-12-23, 814 rows
+[04:47:29] members=525 by_market={'TWSE': 353, 'TPEX': 172} excluded={'disposition': 6, 'low_volume': 848, 'no_company_profile': 1, 'no_quote': 4, 'not_common_stock': 39, 'not_daytrade_listed': 13, 'price_out_of_range': 598}
+[04:47:29] wrote pool/2026-12-24.json and pool/latest.json
