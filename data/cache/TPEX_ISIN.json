@@ -1,7 +1,7 @@
 {
   "id": "TPEX_ISIN",
   "source_date": null,
-  "fetched_at": "2026-12-18T00:01:33+08:00",
+  "fetched_at": "2026-12-25T00:49:54+08:00",
   "rows": [
     {"code":"1240","industry":"農業科技業","name":"茂生農經"},
     {"code":"1259","industry":"觀光餐旅","name":"安心"},
@@ -711,7 +711,7 @@
     {"code":"6856","industry":"文化創意業","name":"鑫傳"},
     {"code":"6859","industry":"光電業","name":"伯特光"},
     {"code":"6865","industry":"數位雲端","name":"偉康科技"},
-    {"code":"6870","industry":"數位雲端","name":"騰雲"},
+    {"code":"6870","industry":"數位雲端","name":"騰雲*"},
     {"code":"6872","industry":"生技醫療業","name":"浩宇生醫"},
     {"code":"6874","industry":"資訊服務業","name":"倍力"},
     {"code":"6875","industry":"生技醫療業","name":"國邑*"},
