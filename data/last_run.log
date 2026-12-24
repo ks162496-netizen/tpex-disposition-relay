@@ -1,23 +1,21 @@
-[10:55:04] build_pool start, run_reason=schedule 40 22 * * 0-4
-[10:55:05] TWSE_HOLIDAY: fresh, 29 rows, source_date 2027-12-31
-[10:55:05] target=2026-12-24 data_date=2026-12-23
-[10:55:06] TWSE_COMPANY: fresh, 1101 rows, source_date 2026-12-23
-[10:55:08] TWSE_DAILY: fresh, 1129 rows, source_date 2026-12-23
-[10:55:08] TWSE_CHANGED: fresh, 9 rows, source_date None
-[10:55:09] TPEX_ISIN: fresh, 903 rows, source_date None
-[10:55:09] TWSE_DISPOSITION: fresh, 3 rows, source_date None
-[10:55:09] TWSE_HALT: fresh, 27 rows, source_date None
-[10:55:10] TWSE_DAYTRADE: fresh, 1259 rows, source_date 2026-12-24
-[10:55:56] TPEX_COMPANY: attempt 1/3 failed: TimeoutError: The read operation timed out
-[10:56:35] TPEX_COMPANY: fresh, 903 rows, source_date 2026-12-23
-[10:56:44] TPEX_DAILY: attempt 1/3 failed: HTTPError: HTTP Error 520: <none>
-[10:57:24] TPEX_DAILY: fresh, 901 rows, source_date 2026-12-23
-[10:57:24] TPEX_STATUS: fresh, 21 rows, source_date 2026-12-23
-[10:57:25] TPEX_DISPOSITION: fresh, 15 rows, source_date None
-[10:57:37] TPEX_HALT: fresh, 382 rows, source_date None
-[10:57:44] TPEX_DAYTRADE[2026-12-24]: attempt 1/3 failed: HTTPError: HTTP Error 520: <none>
-[10:58:05] TPEX_DAYTRADE: fresh list for 2026-12-24, 860 rows
-[10:58:10] TWSE_MARGIN: fresh for 2026-12-23, 1072 rows
-[10:58:10] TPEX_MARGIN: fresh for 2026-12-23, 814 rows
-[10:58:10] members=525 by_market={'TWSE': 353, 'TPEX': 172} excluded={'disposition': 6, 'low_volume': 848, 'no_company_profile': 1, 'no_quote': 4, 'not_common_stock': 39, 'not_daytrade_listed': 13, 'price_out_of_range': 598}
-[10:58:10] wrote pool/2026-12-24.json and pool/latest.json
+[11:41:41] build_pool start, run_reason=schedule 40 23 * * 0-4
+[11:41:42] TWSE_HOLIDAY: fresh, 29 rows, source_date 2027-12-31
+[11:41:42] target=2026-12-24 data_date=2026-12-23
+[11:41:44] TWSE_COMPANY: fresh, 1101 rows, source_date 2026-12-23
+[11:41:45] TPEX_COMPANY: fresh, 903 rows, source_date 2026-12-23
+[11:41:45] TWSE_DAILY: fresh, 1129 rows, source_date 2026-12-23
+[11:41:46] TPEX_ISIN: fresh, 903 rows, source_date None
+[11:41:46] TWSE_CHANGED: fresh, 9 rows, source_date None
+[11:41:46] TWSE_DISPOSITION: fresh, 3 rows, source_date None
+[11:41:47] TWSE_HALT: fresh, 27 rows, source_date None
+[11:41:48] TWSE_DAYTRADE: fresh, 1259 rows, source_date 2026-12-24
+[11:42:37] TPEX_DAILY: attempt 1/3 failed: TimeoutError: The read operation timed out
+[11:43:13] TPEX_DAILY: fresh, 901 rows, source_date 2026-12-23
+[11:43:13] TPEX_STATUS: fresh, 21 rows, source_date 2026-12-23
+[11:43:13] TPEX_DISPOSITION: fresh, 15 rows, source_date None
+[11:43:14] TPEX_HALT: fresh, 382 rows, source_date None
+[11:43:14] TPEX_DAYTRADE: fresh list for 2026-12-24, 860 rows
+[11:43:20] TWSE_MARGIN: fresh for 2026-12-23, 1072 rows
+[11:43:21] TPEX_MARGIN: fresh for 2026-12-23, 814 rows
+[11:43:21] members=525 by_market={'TWSE': 353, 'TPEX': 172} excluded={'disposition': 6, 'low_volume': 848, 'no_company_profile': 1, 'no_quote': 4, 'not_common_stock': 39, 'not_daytrade_listed': 13, 'price_out_of_range': 598}
+[11:43:21] wrote pool/2026-12-24.json and pool/latest.json
