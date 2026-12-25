@@ -1,24 +1,24 @@
-[07:52:01] build_pool start, run_reason=workflow_dispatch
-[07:52:02] TWSE_HOLIDAY: fresh, 29 rows, source_date 2027-12-31
-[07:52:02] target=2026-12-25 data_date=2026-12-24
-[07:52:02] TWSE_COMPANY: fresh, 1102 rows, source_date 2026-12-24
-[07:52:02] TWSE_DAILY: fresh, 1129 rows, source_date 2026-12-24
-[07:52:02] TWSE_CHANGED: fresh, 9 rows, source_date None
-[07:52:02] TWSE_DISPOSITION: fresh, 2 rows, source_date None
-[07:52:03] TWSE_HALT: fresh, 27 rows, source_date None
-[07:52:03] TWSE_DAYTRADE: fresh, 1260 rows, source_date 2026-12-28
-[07:52:05] TPEX_ISIN: fresh, 903 rows, source_date None
-[07:52:07] TPEX_COMPANY: fresh, 903 rows, source_date 2026-12-24
-[07:52:17] TPEX_DAILY: fresh, 901 rows, source_date 2026-12-24
-[07:52:19] TPEX_STATUS: fresh, 21 rows, source_date 2026-12-24
-[07:52:19] TPEX_DISPOSITION: fresh, 12 rows, source_date None
-[07:52:20] TPEX_HALT: fresh, 382 rows, source_date None
-[07:52:21] TPEX_DAYTRADE: list for 2026-12-25 not published (0 rows); trying previous trading day
-[07:52:21] TPEX_DAYTRADE: fresh list for 2026-12-24, 860 rows
-[07:52:26] TWSE_MARGIN: fresh for 2026-12-24, 1072 rows
-[07:52:27] TPEX_MARGIN: fresh for 2026-12-24, 814 rows
-[07:52:27] WARNING: TWSE day-trade list dated 2026-12-28 is after target 2026-12-25
-[07:52:27] WARNING: TWSE day-trade list for 2026-12-25 not published yet; using list of 2026-12-28
-[07:52:27] WARNING: TPEX day-trade list for 2026-12-25 not published yet; using list of 2026-12-24
-[07:52:27] members=476 by_market={'TWSE': 323, 'TPEX': 153} excluded={'disposition': 6, 'low_volume': 910, 'no_quote': 4, 'not_common_stock': 39, 'not_daytrade_listed': 11, 'price_out_of_range': 588}
-[07:52:27] wrote pool/2026-12-25.json and pool/latest.json
+[10:45:28] build_pool start, run_reason=schedule 40 22 * * 0-4
+[10:45:30] TWSE_HOLIDAY: fresh, 29 rows, source_date 2027-12-31
+[10:45:30] target=2026-12-25 data_date=2026-12-24
+[10:45:32] TWSE_COMPANY: fresh, 1102 rows, source_date 2026-12-24
+[10:45:33] TWSE_DAILY: fresh, 1129 rows, source_date 2026-12-24
+[10:45:34] TWSE_CHANGED: fresh, 9 rows, source_date None
+[10:45:34] TPEX_ISIN: fresh, 903 rows, source_date None
+[10:45:34] TWSE_DISPOSITION: fresh, 2 rows, source_date None
+[10:45:35] TWSE_HALT: fresh, 27 rows, source_date None
+[10:45:36] TWSE_DAYTRADE: fresh, 1260 rows, source_date 2026-12-28
+[10:46:51] TPEX_COMPANY: fresh, 903 rows, source_date 2026-12-24
+[10:47:09] TPEX_DAILY: fresh, 901 rows, source_date 2026-12-24
+[10:47:14] TPEX_STATUS: fresh, 21 rows, source_date 2026-12-24
+[10:47:15] TPEX_DISPOSITION: fresh, 12 rows, source_date None
+[10:47:16] TPEX_HALT: fresh, 382 rows, source_date None
+[10:47:16] TPEX_DAYTRADE: list for 2026-12-25 not published (0 rows); trying previous trading day
+[10:47:17] TPEX_DAYTRADE: fresh list for 2026-12-24, 860 rows
+[10:47:22] TWSE_MARGIN: fresh for 2026-12-24, 1072 rows
+[10:47:23] TPEX_MARGIN: fresh for 2026-12-24, 814 rows
+[10:47:23] WARNING: TWSE day-trade list dated 2026-12-28 is after target 2026-12-25
+[10:47:23] WARNING: TWSE day-trade list for 2026-12-25 not published yet; using list of 2026-12-28
+[10:47:23] WARNING: TPEX day-trade list for 2026-12-25 not published yet; using list of 2026-12-24
+[10:47:23] members=476 by_market={'TWSE': 323, 'TPEX': 153} excluded={'disposition': 6, 'low_volume': 910, 'no_quote': 4, 'not_common_stock': 39, 'not_daytrade_listed': 11, 'price_out_of_range': 588}
+[10:47:23] wrote pool/2026-12-25.json and pool/latest.json
