@@ -63,6 +63,57 @@ class CalendarTests(unittest.TestCase):
         self.assertEqual(bp.resolve_dates(now, set()), (date(2026, 11, 9), date(2026, 11, 6)))
 
 
+class CalendarYearsTests(unittest.TestCase):
+    """12/25 2026: the exchange's list already held 2027 only, so Constitution Day was taken as a session, every run after
+    it expected quotes of 12/25 and the pool for 12/28 failed."""
+    R2026 = [{"date": d, "name": "放假", "description": ""} for d in
+             ("2026-01-01", "2026-09-28", "2026-10-09", "2026-10-26", "2026-12-25")]
+    R2027 = [{"date": d, "name": n, "description": ""} for d, n in
+             (("2027-01-01", "開國紀念日"), ("2027-01-04", "國曆新年開始交易日"), ("2027-02-01", "農曆春節前最後交易日"),
+              ("2027-02-02", "市場無交易"), ("2027-02-04", "春節"))]
+
+    def dates(self, years, *now):
+        rows = [r for y in years.values() for r in y]
+        return bp.resolve_dates(datetime(*now, tzinfo=bp.TAIPEI), bp.holidays_from_rows(rows))
+
+    def test_old_failure(self):
+        self.assertEqual(self.dates({"2027": self.R2027}, 2026, 12, 26, 4, 40), (date(2026, 12, 28), date(2026, 12, 25)))
+
+    def test_next_year_list_keeps_this_year(self):
+        years = bp.merge_calendar_years({"2026": self.R2026}, self.R2027, date(2026, 12, 26))
+        self.assertEqual(sorted(years), ["2026", "2027"])
+        monday = (date(2026, 12, 28), date(2026, 12, 24))
+        self.assertEqual(self.dates(years, 2026, 12, 24, 17, 40), monday)
+        self.assertEqual(self.dates(years, 2026, 12, 25, 6, 40), monday)   # the holiday itself is never a target
+        self.assertEqual(self.dates(years, 2026, 12, 26, 4, 40), monday)
+        self.assertEqual(self.dates(years, 2026, 12, 28, 6, 40), monday)
+        self.assertEqual(self.dates(years, 2026, 12, 31, 17, 40), (date(2027, 1, 4), date(2026, 12, 31)))
+        self.assertEqual(self.dates(years, 2027, 1, 4, 6, 40), (date(2027, 1, 4), date(2026, 12, 31)))
+        self.assertEqual(self.dates(years, 2027, 2, 1, 6, 40)[0], date(2027, 2, 1))
+
+    def test_merge_rules(self):
+        old = {"2025": self.R2026, "2026": self.R2026}
+        self.assertEqual(sorted(bp.merge_calendar_years(old, [], date(2027, 1, 4))), ["2026"])      # failed fetch keeps years
+        revised = self.R2026 + [{"date": "2026-12-28", "name": "放假", "description": ""}]
+        self.assertEqual(bp.merge_calendar_years(old, revised, date(2026, 12, 1))["2026"], revised)  # a revision wins
+        stray = self.R2027 + [{"date": "2026-12-30", "name": "x", "description": ""}]
+        self.assertEqual(bp.merge_calendar_years(old, stray, date(2026, 12, 1))["2026"], self.R2026)  # one stray row does not
+
+    def test_repository_file(self):
+        holidays = bp.holidays_from_rows([r for y in bp.load_calendar_years().values() for r in y])
+        self.assertIn(date(2027, 1, 1), holidays)
+        self.assertTrue(bp.is_trading_day(date(2027, 1, 4), holidays))
+
+    def test_closed_day_fallback(self):
+        monday, friday = datetime(2026, 12, 28, 6, 40, tzinfo=bp.TAIPEI), date(2026, 12, 25)
+        self.assertEqual(bp.closed_day_fallback(monday, friday, ["2026-12-24", "2026-12-24"]), date(2026, 12, 24))
+        self.assertIsNone(bp.closed_day_fallback(monday, friday, ["2026-12-25", "2026-12-24"]))   # one market has them
+        self.assertIsNone(bp.closed_day_fallback(monday, friday, ["2026-12-25", "2026-12-25"]))
+        self.assertIsNone(bp.closed_day_fallback(monday, friday, [None, None]))
+        evening = datetime(2026, 12, 25, 17, 40, tzinfo=bp.TAIPEI)                                 # quotes may just be late
+        self.assertIsNone(bp.closed_day_fallback(evening, friday, ["2026-12-24", "2026-12-24"]))
+
+
 def company(code, industry="24", name=None):
     return {"code": code, "name": name or f"N{code}", "industry": industry, "date": "2026-11-05"}
 

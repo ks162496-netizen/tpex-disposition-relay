@@ -28,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 POOL_DIR = ROOT / "pool"
 CACHE_DIR = ROOT / "data" / "cache"
+CALENDAR_FILE = ROOT / "data" / "twse_holidays_by_year.json"  # every year the exchange has published, kept across years
 TAIPEI = timezone(timedelta(hours=8))  # Taiwan has no DST.
 SCHEMA = "SIMPLE_POOL_V1"
 
@@ -161,13 +162,36 @@ def fmt(d: date | None) -> str | None:
 def holidays_from_rows(rows: list[dict]) -> set[date]:
     result = set()
     for row in rows:
-        text = f"{row.get('Name', '')}{row.get('Description', '')}"
+        text = "".join(str(row.get(k) or "") for k in ("Name", "Description", "name", "description"))
         if any(k in text for k in ("開始交易", "最後交易", "照常交易")):
             continue  # these entries are trading days
-        d = parse_date(row.get("Date"))
+        d = parse_date(row.get("Date") or row.get("date"))
         if d:
             result.add(d)
     return result
+
+
+def merge_calendar_years(stored: dict[str, list[dict]], fresh: list[dict], today: date) -> dict[str, list[dict]]:
+    """The exchange publishes one calendar year at a time: from mid-November the list holds next year only, so the
+    rest of the current year must come from what was stored before. A fresh list replaces only the years it covers;
+    years older than last year are dropped."""
+    by_year: dict[str, list[dict]] = {}
+    for row in fresh:
+        d = parse_date(row.get("date"))
+        if d:
+            by_year.setdefault(str(d.year), []).append(row)
+    merged = dict(stored)
+    merged.update({y: rows for y, rows in by_year.items() if len(rows) >= MIN_ROWS["TWSE_HOLIDAY"]})
+    return {y: merged[y] for y in sorted(merged) if int(y) >= today.year - 1}
+
+
+def closed_day_fallback(started: datetime, data_date: date, quote_dates: list[str | None]) -> date | None:
+    """A session that is over must have quotes. When both markets still show the same earlier day, data_date was not a
+    trading day (a typhoon day, or a holiday missing from the calendar): return that earlier day, else None."""
+    if started.astimezone(TAIPEI).date() <= data_date or len(set(quote_dates)) != 1:
+        return None
+    last = parse_date(quote_dates[0])
+    return last if last and last < data_date else None
 
 
 def is_trading_day(d: date, holidays: set[date]) -> bool:
@@ -645,6 +669,22 @@ def fetch_source(source_id: str) -> tuple[list[dict] | None, dict]:
     return rows, {"status": "fresh", "source_date": sdate, "rows": len(rows), "fetched_at": fetched_at, "error": None}
 
 
+def load_calendar_years() -> dict[str, list[dict]]:
+    try:
+        years = json.loads(CALENDAR_FILE.read_text(encoding="utf-8"))
+        return {y: rows for y, rows in years.items() if re.fullmatch(r"\d{4}", y) and isinstance(rows, list)}
+    except (OSError, ValueError, AttributeError):
+        return {}
+
+
+def save_calendar_years(years: dict[str, list[dict]]) -> None:
+    blocks = []
+    for y in sorted(years):
+        rows = ",\n".join("    " + json.dumps(r, ensure_ascii=False, sort_keys=True, separators=(",", ":")) for r in years[y])
+        blocks.append(f'  "{y}": [\n{rows}\n  ]')
+    write_atomic(CALENDAR_FILE, "{\n" + ",\n".join(blocks) + "\n}\n")
+
+
 def fetch_tpex_daytrade(target: date, holidays: set[date]) -> tuple[list[dict] | None, dict]:
     """Fetch the TPEX day-trade list for target; if not yet published, walk back to older lists."""
     list_date = target
@@ -831,11 +871,16 @@ def main() -> int:
     warnings: list[str] = []
 
     holiday_rows, sources["TWSE_HOLIDAY"] = fetch_source("TWSE_HOLIDAY")
-    holidays = holidays_from_rows(holiday_rows or [])
-    if holiday_rows is None:
-        warnings.append("holiday calendar unavailable: weekday-only calendar used")
+    stored_years = load_calendar_years()
+    calendar_years = merge_calendar_years(stored_years, holiday_rows or [], started.date())
+    if calendar_years and calendar_years != stored_years:
+        save_calendar_years(calendar_years)
+        log(f"holiday calendar: years {', '.join(calendar_years)} stored")
+    holidays = holidays_from_rows([r for rows in calendar_years.values() for r in rows])
     target, data_date = resolve_dates(started, holidays)
     log(f"target={target} data_date={data_date}")
+    for year in sorted({str(started.year), str(target.year), str(data_date.year)} - set(calendar_years)):
+        warnings.append(f"no holiday list for {year}: weekday-only calendar used for that year")
 
     twse_ids = ["TWSE_COMPANY", "TWSE_DAILY", "TWSE_CHANGED", "TWSE_DISPOSITION", "TWSE_HALT", "TWSE_DAYTRADE"]
     tpex_ids = ["TPEX_COMPANY", "TPEX_DAILY", "TPEX_STATUS", "TPEX_DISPOSITION", "TPEX_HALT"]
@@ -860,6 +905,11 @@ def main() -> int:
         futures = [pool.submit(run_twse), pool.submit(run_tpex), pool.submit(run_serial, ["TPEX_ISIN"])]
         for f in futures:
             f.result()
+
+    closed = closed_day_fallback(started, data_date, [source_date_of(data.get(f"{m}_DAILY") or []) for m in ("TWSE", "TPEX")])
+    if closed:
+        warnings.append(f"no market quotes for {data_date}: taken as a closed day, using {closed}")
+        data_date = closed
 
     # Day-trade list: target date preferred; otherwise most recent published list (<= target).
     daytrade_date, daytrade_fallback = {}, {}
