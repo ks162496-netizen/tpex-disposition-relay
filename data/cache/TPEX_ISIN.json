@@ -1,7 +1,7 @@
 {
   "id": "TPEX_ISIN",
   "source_date": null,
-  "fetched_at": "2026-12-25T00:49:54+08:00",
+  "fetched_at": "2026-12-29T04:18:05+08:00",
   "rows": [
     {"code":"1240","industry":"農業科技業","name":"茂生農經"},
     {"code":"1259","industry":"觀光餐旅","name":"安心"},
@@ -641,6 +641,7 @@
     {"code":"6593","industry":"資訊服務業","name":"台灣銘板"},
     {"code":"6596","industry":"文化創意業","name":"寬宏藝術"},
     {"code":"6597","industry":"電子零組件業","name":"立誠"},
+    {"code":"6599","industry":"電腦及週邊設備業","name":"普達系統"},
     {"code":"6603","industry":"電機機械","name":"富強鑫"},
     {"code":"6604","industry":"電機機械","name":"儒億"},
     {"code":"6609","industry":"電機機械","name":"瀧澤科"},
@@ -768,6 +769,7 @@
     {"code":"7751","industry":"半導體業","name":"竑騰"},
     {"code":"7753","industry":"光電業","name":"星亞"},
     {"code":"7757","industry":"觀光餐旅","name":"金色三麥"},
+    {"code":"7762","industry":"生技醫療業","name":"吉晟生"},
     {"code":"7767","industry":"資訊服務業","name":"仁大資訊"},
     {"code":"7770","industry":"半導體業","name":"君曜"},
     {"code":"7772","industry":"半導體業","name":"耀穎"},
@@ -791,6 +793,7 @@
     {"code":"7856","industry":"半導體業","name":"漢測"},
     {"code":"7869","industry":"電機機械","name":"宏于電機"},
     {"code":"7872","industry":"半導體業","name":"登豐"},
+    {"code":"7881","industry":"生技醫療業","name":"科明"},
     {"code":"7889","industry":"食品工業","name":"騰勢"},
     {"code":"8024","industry":"半導體業","name":"佑華"},
     {"code":"8027","industry":"電機機械","name":"鈦昇"},
