@@ -1,24 +1,21 @@
-[10:22:37] build_pool start, run_reason=schedule 40 22 * * 0-4
-[10:22:38] TWSE_HOLIDAY: fresh, 29 rows, source_date 2027-12-31
-[10:22:38] target=2026-12-28 data_date=2026-12-24
-[10:22:41] TWSE_COMPANY: fresh, 1102 rows, source_date 2026-12-27
-[10:22:42] TPEX_COMPANY: fresh, 903 rows, source_date 2026-12-27
-[10:22:42] TWSE_DAILY: fresh, 1129 rows, source_date 2026-12-24
-[10:22:43] TPEX_ISIN: fresh, 903 rows, source_date None
-[10:22:43] TWSE_CHANGED: fresh, 9 rows, source_date None
-[10:22:44] TWSE_DISPOSITION: fresh, 2 rows, source_date None
-[10:22:44] TWSE_HALT: fresh, 27 rows, source_date None
-[10:22:46] TWSE_DAYTRADE: fresh, 1260 rows, source_date 2026-12-28
-[10:22:54] TPEX_DAILY: attempt 1/3 failed: HTTPError: HTTP Error 525: <none>
-[10:25:08] TPEX_DAILY: attempt 2/3 failed: TimeoutError: The read operation timed out
-[10:27:27] TPEX_DAILY: attempt 3/3 failed: JSONDecodeError: Expecting ':' delimiter: line 80 column 130 (char 31427)
-[10:27:27] TPEX_DAILY: using stale cache from 2026-12-25T00:50:09+08:00 (source_date 2026-12-24)
-[10:27:35] TPEX_STATUS: fresh, 21 rows, source_date 2026-12-24
-[10:27:49] TPEX_DISPOSITION: fresh, 12 rows, source_date None
-[10:27:49] TPEX_HALT: fresh, 382 rows, source_date None
-[10:28:03] TPEX_DAYTRADE[2026-12-28]: attempt 1/3 failed: HTTPError: HTTP Error 525: <none>
-[10:28:24] TPEX_DAYTRADE: fresh list for 2026-12-28, 861 rows
-[10:28:29] TWSE_MARGIN: fresh for 2026-12-24, 1072 rows
-[10:28:37] TPEX_MARGIN: fresh for 2026-12-24, 814 rows
-[10:28:37] members=476 by_market={'TWSE': 323, 'TPEX': 153} excluded={'disposition': 6, 'low_volume': 910, 'no_quote': 4, 'not_common_stock': 39, 'not_daytrade_listed': 11, 'price_out_of_range': 588}
-[10:28:37] wrote pool/2026-12-28.json and pool/latest.json
+[11:16:45] build_pool start, run_reason=schedule 40 23 * * 0-4
+[11:16:46] TWSE_HOLIDAY: fresh, 29 rows, source_date 2027-12-31
+[11:16:46] target=2026-12-28 data_date=2026-12-24
+[11:16:48] TWSE_COMPANY: fresh, 1102 rows, source_date 2026-12-27
+[11:16:49] TPEX_ISIN: fresh, 903 rows, source_date None
+[11:16:50] TWSE_DAILY: fresh, 1129 rows, source_date 2026-12-24
+[11:16:51] TWSE_CHANGED: fresh, 9 rows, source_date None
+[11:16:51] TWSE_DISPOSITION: fresh, 2 rows, source_date None
+[11:16:52] TWSE_HALT: fresh, 27 rows, source_date None
+[11:16:53] TWSE_DAYTRADE: fresh, 1260 rows, source_date 2026-12-28
+[11:17:00] TPEX_COMPANY: attempt 1/3 failed: HTTPError: HTTP Error 525: <none>
+[11:17:22] TPEX_COMPANY: fresh, 903 rows, source_date 2026-12-27
+[11:17:32] TPEX_DAILY: fresh, 901 rows, source_date 2026-12-24
+[11:17:46] TPEX_STATUS: fresh, 21 rows, source_date 2026-12-24
+[11:17:46] TPEX_DISPOSITION: fresh, 12 rows, source_date None
+[11:17:48] TPEX_HALT: fresh, 382 rows, source_date None
+[11:17:48] TPEX_DAYTRADE: fresh list for 2026-12-28, 861 rows
+[11:17:53] TWSE_MARGIN: fresh for 2026-12-24, 1072 rows
+[11:17:54] TPEX_MARGIN: fresh for 2026-12-24, 814 rows
+[11:17:54] members=476 by_market={'TWSE': 323, 'TPEX': 153} excluded={'disposition': 6, 'low_volume': 910, 'no_quote': 4, 'not_common_stock': 39, 'not_daytrade_listed': 11, 'price_out_of_range': 588}
+[11:17:54] wrote pool/2026-12-28.json and pool/latest.json
