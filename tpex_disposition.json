@@ -4,22 +4,12 @@
   "source_name": "TPEx 上櫃處置有價證券資訊",
   "source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
   "resolved_source_url": "https://www.tpex.org.tw/web/bulletin/disposal_information/disposal_information_result.php?l=zh-tw&o=data",
-  "fetched_at_utc": "2026-12-31T14:45:59.029953Z",
-  "fetched_at_taipei": "2026-12-31T22:45:59.029953+08:00",
-  "last_attempt_at": "2026-12-31T14:45:58.515102Z",
-  "last_successful_fetch_at": "2026-12-31T14:45:59.029953Z",
-  "source_publication_date": "2026-12-31",
+  "fetched_at_utc": "2026-12-31T17:40:58.219970Z",
+  "fetched_at_taipei": "2027-01-01T01:40:58.219970+08:00",
+  "last_attempt_at": "2026-12-31T17:40:57.718716Z",
+  "last_successful_fetch_at": "2026-12-31T17:40:58.219970Z",
+  "source_publication_date": "2026-12-30",
   "effective_periods": [
-    {
-      "security_code": "6733",
-      "from": "2027-01-04",
-      "through": "2027-01-08"
-    },
-    {
-      "security_code": "717405",
-      "from": "2027-01-04",
-      "through": "2027-01-08"
-    },
     {
       "security_code": "5353",
       "from": "2026-12-31",
@@ -87,7 +77,7 @@
   "eligibility_status": "UNKNOWN_SOURCE_ROLE_BINDING",
   "complete_response_structure": true,
   "empty_result_basis": null,
-  "record_count": 14,
+  "record_count": 12,
   "security_codes": [
     "3259",
     "3664",
@@ -98,29 +88,11 @@
     "52121",
     "5353",
     "53887",
-    "6733",
-    "717405",
     "7819",
     "8272"
   ],
-  "security_code_count": 13,
+  "security_code_count": 11,
   "records": [
-    {
-      "公布日期": "1151231",
-      "證券代號": "6733",
-      "證券名稱": "博晟生醫",
-      "處置起訖時間": "1160104~1160108",
-      "處置原因": "連續3個營業日",
-      "處置內容": "* 公布日期：115/12/31* 證券代號：6733* 證券名稱：博晟生醫股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自116年1月4日起5個營業日(116年1月4日至116年1月8日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。"
-    },
-    {
-      "公布日期": "1151231",
-      "證券代號": "717405",
-      "證券名稱": "旺矽富邦7A購01",
-      "處置起訖時間": "1160104~1160108",
-      "處置原因": "連續3個營業日",
-      "處置內容": "* 公布日期：115/12/31* 證券代號：717405* 證券名稱：旺矽富邦7A購01* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自116年1月4日起5個營業日(116年1月4日至116年1月8日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。"
-    },
     {
       "公布日期": "1151230",
       "證券代號": "5353",
@@ -225,12 +197,12 @@
   },
   "auxiliary_sources": {
     "company_profiles": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-31T03:45:56.832658Z",
-      "last_attempt_at": "2026-12-31T14:45:59.029953Z",
-      "last_successful_fetch_at": "2026-12-31T03:45:56.832658Z",
+      "source_fetched_at_utc": "2026-12-31T17:41:00.565758Z",
+      "last_attempt_at": "2026-12-31T17:40:58.219970Z",
+      "last_successful_fetch_at": "2026-12-31T17:41:00.565758Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -241,15 +213,15 @@
         "policy_completed_trading_days": 5,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     },
     "institutions": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-31T03:46:03.799150Z",
-      "last_attempt_at": "2026-12-31T14:45:59.029953Z",
-      "last_successful_fetch_at": "2026-12-31T03:46:03.799150Z",
+      "source_fetched_at_utc": "2026-12-31T17:41:03.563443Z",
+      "last_attempt_at": "2026-12-31T17:40:58.219970Z",
+      "last_successful_fetch_at": "2026-12-31T17:41:03.563443Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -260,15 +232,15 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     },
     "margin": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-31T03:46:11.760703Z",
-      "last_attempt_at": "2026-12-31T14:45:59.029953Z",
-      "last_successful_fetch_at": "2026-12-31T03:46:11.760703Z",
+      "source_fetched_at_utc": "2026-12-31T17:41:11.749994Z",
+      "last_attempt_at": "2026-12-31T17:40:58.219970Z",
+      "last_successful_fetch_at": "2026-12-31T17:41:11.749994Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -279,15 +251,15 @@
         "policy_completed_trading_days": 1,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     },
     "tdcc": {
-      "status": "stale_fallback",
+      "status": "fresh_fetch_native_coverage_unknown",
       "stale": true,
       "published": true,
-      "source_fetched_at_utc": "2026-12-30T17:26:44.988144Z",
-      "last_attempt_at": "2026-12-31T14:45:59.029953Z",
-      "last_successful_fetch_at": "2026-12-30T17:26:44.988144Z",
+      "source_fetched_at_utc": "2026-12-31T17:41:17.707710Z",
+      "last_attempt_at": "2026-12-31T17:40:58.219970Z",
+      "last_successful_fetch_at": "2026-12-31T17:41:17.707710Z",
       "source_publication_date": "UNKNOWN",
       "covered_through": "UNKNOWN",
       "quality": {
@@ -298,7 +270,7 @@
         "policy_completed_trading_days": null,
         "calendar_binding": "UNKNOWN"
       },
-      "refresh_error": "BudgetExceeded"
+      "refresh_error": null
     }
   }
 }
