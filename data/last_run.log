@@ -1,23 +1,23 @@
-[01:41:40] build_pool start, run_reason=schedule 40 9 * * 1-5
-[01:41:41] TWSE_HOLIDAY: fresh, 29 rows, source_date 2027-12-31
-[01:41:41] target=2027-01-04 data_date=2026-12-31
-[01:41:43] TWSE_COMPANY: fresh, 1101 rows, source_date 2026-12-31
-[01:41:43] TPEX_COMPANY: fresh, 906 rows, source_date 2027-01-01
-[01:41:44] TWSE_DAILY: fresh, 1129 rows, source_date 2026-12-31
-[01:41:45] TWSE_CHANGED: fresh, 9 rows, source_date None
-[01:41:45] TPEX_ISIN: fresh, 906 rows, source_date None
-[01:41:46] TWSE_DISPOSITION: fresh, 10 rows, source_date None
-[01:41:47] TWSE_HALT: fresh, 27 rows, source_date None
-[01:41:48] TWSE_DAYTRADE: fresh, 1256 rows, source_date 2027-01-04
-[01:42:11] TPEX_DAILY: fresh, 905 rows, source_date 2026-12-31
-[01:42:15] TPEX_STATUS: fresh, 20 rows, source_date 2026-12-31
-[01:42:20] TPEX_DISPOSITION: fresh, 12 rows, source_date None
-[01:42:24] TPEX_HALT: attempt 1/3 failed: RuntimeError: 1 rows but none usable; fields: ['CompanyName', 'Date', 'DateOfResumedTrading', 'DateOfSuspendedTrading', 'SecuritiesCompanyCode', 'Serial', 'TimeOfResumedTrading', 'TimeOfSuspendedTrading']
-[01:42:46] TPEX_HALT: attempt 2/3 failed: RuntimeError: 1 rows but none usable; fields: ['CompanyName', 'Date', 'DateOfResumedTrading', 'DateOfSuspendedTrading', 'SecuritiesCompanyCode', 'Serial', 'TimeOfResumedTrading', 'TimeOfSuspendedTrading']
-[01:43:27] TPEX_HALT: attempt 3/3 failed: RuntimeError: 1 rows but none usable; fields: ['CompanyName', 'Date', 'DateOfResumedTrading', 'DateOfSuspendedTrading', 'SecuritiesCompanyCode', 'Serial', 'TimeOfResumedTrading', 'TimeOfSuspendedTrading']
-[01:43:27] TPEX_HALT: using stale cache from 2026-12-23T01:12:45+08:00 (source_date None)
-[01:43:27] TPEX_DAYTRADE: fresh list for 2027-01-04, 865 rows
-[01:43:31] TWSE_MARGIN: fresh for 2026-12-31, 1071 rows
-[01:43:32] TPEX_MARGIN: fresh for 2026-12-31, 814 rows
-[01:43:32] members=481 by_market={'TWSE': 323, 'TPEX': 158} excluded={'disposition': 7, 'low_volume': 911, 'no_quote': 2, 'not_common_stock': 39, 'not_daytrade_listed': 11, 'price_out_of_range': 585}
-[01:43:32] wrote pool/2027-01-04.json and pool/latest.json
+[04:59:57] build_pool start, run_reason=schedule 40 13 * * 1-5
+[04:59:59] TWSE_HOLIDAY: fresh, 29 rows, source_date 2027-12-31
+[04:59:59] target=2027-01-04 data_date=2026-12-31
+[05:00:00] TWSE_COMPANY: fresh, 1101 rows, source_date 2026-12-31
+[05:00:00] TPEX_COMPANY: fresh, 906 rows, source_date 2027-01-01
+[05:00:01] TWSE_DAILY: fresh, 1129 rows, source_date 2026-12-31
+[05:00:02] TWSE_CHANGED: fresh, 9 rows, source_date None
+[05:00:02] TWSE_DISPOSITION: fresh, 10 rows, source_date None
+[05:00:03] TWSE_HALT: fresh, 27 rows, source_date None
+[05:00:04] TPEX_ISIN: fresh, 906 rows, source_date None
+[05:00:04] TWSE_DAYTRADE: fresh, 1256 rows, source_date 2027-01-04
+[05:00:12] TPEX_DAILY: fresh, 905 rows, source_date 2026-12-31
+[05:00:14] TPEX_STATUS: fresh, 20 rows, source_date 2026-12-31
+[05:00:14] TPEX_DISPOSITION: fresh, 12 rows, source_date None
+[05:00:15] TPEX_HALT: attempt 1/3 failed: RuntimeError: 1 rows but none usable; fields: ['CompanyName', 'Date', 'DateOfResumedTrading', 'DateOfSuspendedTrading', 'SecuritiesCompanyCode', 'Serial', 'TimeOfResumedTrading', 'TimeOfSuspendedTrading']
+[05:00:35] TPEX_HALT: attempt 2/3 failed: RuntimeError: 1 rows but none usable; fields: ['CompanyName', 'Date', 'DateOfResumedTrading', 'DateOfSuspendedTrading', 'SecuritiesCompanyCode', 'Serial', 'TimeOfResumedTrading', 'TimeOfSuspendedTrading']
+[05:01:15] TPEX_HALT: attempt 3/3 failed: RuntimeError: 1 rows but none usable; fields: ['CompanyName', 'Date', 'DateOfResumedTrading', 'DateOfSuspendedTrading', 'SecuritiesCompanyCode', 'Serial', 'TimeOfResumedTrading', 'TimeOfSuspendedTrading']
+[05:01:15] TPEX_HALT: using stale cache from 2026-12-23T01:12:45+08:00 (source_date None)
+[05:01:22] TPEX_DAYTRADE: fresh list for 2027-01-04, 865 rows
+[05:01:26] TWSE_MARGIN: fresh for 2026-12-31, 1071 rows
+[05:01:30] TPEX_MARGIN: fresh for 2026-12-31, 814 rows
+[05:01:30] members=481 by_market={'TWSE': 323, 'TPEX': 158} excluded={'disposition': 7, 'low_volume': 911, 'no_quote': 2, 'not_common_stock': 39, 'not_daytrade_listed': 11, 'price_out_of_range': 585}
+[05:01:30] wrote pool/2027-01-04.json and pool/latest.json
