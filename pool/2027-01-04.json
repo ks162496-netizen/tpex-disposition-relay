@@ -2,105 +2,105 @@
   "schema": "SIMPLE_POOL_V1",
   "target": "2027-01-04",
   "data_date": "2026-12-31",
-  "generated_at_taipei": "2027-01-01T11:14:49+08:00",
-  "run_reason": "schedule 40 22 * * 0-4",
+  "generated_at_taipei": "2027-01-01T12:02:59+08:00",
+  "run_reason": "schedule 40 23 * * 0-4",
   "sources": {
     "TPEX_COMPANY": {
-      "status": "fresh",
+      "status": "stale_cache",
       "source_date": "2026-12-31",
       "rows": 906,
-      "fetched_at": "2027-01-01T11:13:53+08:00",
-      "error": null
+      "fetched_at": "2027-01-01T01:29:23+08:00",
+      "error": "TimeoutError: The read operation timed out"
     },
     "TPEX_DAILY": {
       "status": "fresh",
       "source_date": "2026-12-31",
       "rows": 905,
-      "fetched_at": "2027-01-01T11:14:02+08:00",
+      "fetched_at": "2027-01-01T12:02:38+08:00",
       "error": null
     },
     "TPEX_DAYTRADE": {
       "status": "fresh",
       "source_date": "2027-01-04",
       "rows": 865,
-      "fetched_at": "2027-01-01T11:14:39+08:00",
+      "fetched_at": "2027-01-01T12:02:48+08:00",
       "error": null
     },
     "TPEX_DISPOSITION": {
       "status": "fresh",
       "source_date": null,
       "rows": 14,
-      "fetched_at": "2027-01-01T11:14:05+08:00",
+      "fetched_at": "2027-01-01T12:02:43+08:00",
       "error": null
     },
     "TPEX_HALT": {
       "status": "fresh",
       "source_date": null,
       "rows": 382,
-      "fetched_at": "2027-01-01T11:14:09+08:00",
+      "fetched_at": "2027-01-01T12:02:44+08:00",
       "error": null
     },
     "TPEX_ISIN": {
       "status": "fresh",
       "source_date": null,
       "rows": 906,
-      "fetched_at": "2027-01-01T11:13:43+08:00",
+      "fetched_at": "2027-01-01T12:00:19+08:00",
       "error": null
     },
     "TPEX_STATUS": {
       "status": "fresh",
       "source_date": "2026-12-31",
       "rows": 20,
-      "fetched_at": "2027-01-01T11:14:04+08:00",
+      "fetched_at": "2027-01-01T12:02:41+08:00",
       "error": null
     },
     "TWSE_CHANGED": {
       "status": "fresh",
       "source_date": null,
       "rows": 9,
-      "fetched_at": "2027-01-01T11:13:43+08:00",
+      "fetched_at": "2027-01-01T12:00:20+08:00",
       "error": null
     },
     "TWSE_COMPANY": {
       "status": "fresh",
       "source_date": "2026-12-31",
       "rows": 1101,
-      "fetched_at": "2027-01-01T11:13:41+08:00",
+      "fetched_at": "2027-01-01T12:00:17+08:00",
       "error": null
     },
     "TWSE_DAILY": {
       "status": "fresh",
       "source_date": "2026-12-31",
       "rows": 1129,
-      "fetched_at": "2027-01-01T11:13:42+08:00",
+      "fetched_at": "2027-01-01T12:00:19+08:00",
       "error": null
     },
     "TWSE_DAYTRADE": {
       "status": "fresh",
       "source_date": "2027-01-04",
       "rows": 1256,
-      "fetched_at": "2027-01-01T11:13:45+08:00",
+      "fetched_at": "2027-01-01T12:00:22+08:00",
       "error": null
     },
     "TWSE_DISPOSITION": {
       "status": "fresh",
       "source_date": null,
       "rows": 10,
-      "fetched_at": "2027-01-01T11:13:44+08:00",
+      "fetched_at": "2027-01-01T12:00:20+08:00",
       "error": null
     },
     "TWSE_HALT": {
       "status": "fresh",
       "source_date": null,
       "rows": 27,
-      "fetched_at": "2027-01-01T11:13:44+08:00",
+      "fetched_at": "2027-01-01T12:00:21+08:00",
       "error": null
     },
     "TWSE_HOLIDAY": {
       "status": "fresh",
       "source_date": "2027-12-31",
       "rows": 29,
-      "fetched_at": "2027-01-01T11:13:40+08:00",
+      "fetched_at": "2027-01-01T12:00:16+08:00",
       "error": null
     }
   },
