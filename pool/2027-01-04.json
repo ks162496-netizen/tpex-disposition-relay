@@ -2,105 +2,105 @@
   "schema": "SIMPLE_POOL_V1",
   "target": "2027-01-04",
   "data_date": "2026-12-31",
-  "generated_at_taipei": "2027-01-01T12:02:59+08:00",
-  "run_reason": "schedule 40 23 * * 0-4",
+  "generated_at_taipei": "2027-01-02T01:43:32+08:00",
+  "run_reason": "schedule 40 9 * * 1-5",
   "sources": {
     "TPEX_COMPANY": {
-      "status": "stale_cache",
-      "source_date": "2026-12-31",
+      "status": "fresh",
+      "source_date": "2027-01-01",
       "rows": 906,
-      "fetched_at": "2027-01-01T01:29:23+08:00",
-      "error": "TimeoutError: The read operation timed out"
+      "fetched_at": "2027-01-02T01:41:43+08:00",
+      "error": null
     },
     "TPEX_DAILY": {
       "status": "fresh",
       "source_date": "2026-12-31",
       "rows": 905,
-      "fetched_at": "2027-01-01T12:02:38+08:00",
+      "fetched_at": "2027-01-02T01:42:11+08:00",
       "error": null
     },
     "TPEX_DAYTRADE": {
       "status": "fresh",
       "source_date": "2027-01-04",
       "rows": 865,
-      "fetched_at": "2027-01-01T12:02:48+08:00",
+      "fetched_at": "2027-01-02T01:43:27+08:00",
       "error": null
     },
     "TPEX_DISPOSITION": {
       "status": "fresh",
       "source_date": null,
-      "rows": 14,
-      "fetched_at": "2027-01-01T12:02:43+08:00",
+      "rows": 12,
+      "fetched_at": "2027-01-02T01:42:20+08:00",
       "error": null
     },
     "TPEX_HALT": {
-      "status": "fresh",
+      "status": "stale_cache",
       "source_date": null,
       "rows": 382,
-      "fetched_at": "2027-01-01T12:02:44+08:00",
-      "error": null
+      "fetched_at": "2026-12-23T01:12:45+08:00",
+      "error": "RuntimeError: 1 rows but none usable; fields: ['CompanyName', 'Date', 'DateOfResumedTrading', 'DateOfSuspendedTrading', 'SecuritiesCompanyCode', 'Serial', 'TimeOfResumedTrading', 'TimeOfSuspendedTrading']"
     },
     "TPEX_ISIN": {
       "status": "fresh",
       "source_date": null,
       "rows": 906,
-      "fetched_at": "2027-01-01T12:00:19+08:00",
+      "fetched_at": "2027-01-02T01:41:45+08:00",
       "error": null
     },
     "TPEX_STATUS": {
       "status": "fresh",
       "source_date": "2026-12-31",
       "rows": 20,
-      "fetched_at": "2027-01-01T12:02:41+08:00",
+      "fetched_at": "2027-01-02T01:42:15+08:00",
       "error": null
     },
     "TWSE_CHANGED": {
       "status": "fresh",
       "source_date": null,
       "rows": 9,
-      "fetched_at": "2027-01-01T12:00:20+08:00",
+      "fetched_at": "2027-01-02T01:41:45+08:00",
       "error": null
     },
     "TWSE_COMPANY": {
       "status": "fresh",
       "source_date": "2026-12-31",
       "rows": 1101,
-      "fetched_at": "2027-01-01T12:00:17+08:00",
+      "fetched_at": "2027-01-02T01:41:43+08:00",
       "error": null
     },
     "TWSE_DAILY": {
       "status": "fresh",
       "source_date": "2026-12-31",
       "rows": 1129,
-      "fetched_at": "2027-01-01T12:00:19+08:00",
+      "fetched_at": "2027-01-02T01:41:44+08:00",
       "error": null
     },
     "TWSE_DAYTRADE": {
       "status": "fresh",
       "source_date": "2027-01-04",
       "rows": 1256,
-      "fetched_at": "2027-01-01T12:00:22+08:00",
+      "fetched_at": "2027-01-02T01:41:48+08:00",
       "error": null
     },
     "TWSE_DISPOSITION": {
       "status": "fresh",
       "source_date": null,
       "rows": 10,
-      "fetched_at": "2027-01-01T12:00:20+08:00",
+      "fetched_at": "2027-01-02T01:41:46+08:00",
       "error": null
     },
     "TWSE_HALT": {
       "status": "fresh",
       "source_date": null,
       "rows": 27,
-      "fetched_at": "2027-01-01T12:00:21+08:00",
+      "fetched_at": "2027-01-02T01:41:47+08:00",
       "error": null
     },
     "TWSE_HOLIDAY": {
       "status": "fresh",
       "source_date": "2027-12-31",
       "rows": 29,
-      "fetched_at": "2027-01-01T12:00:16+08:00",
+      "fetched_at": "2027-01-02T01:41:41+08:00",
       "error": null
     }
   },
@@ -121,11 +121,11 @@
       "TPEX": 158
     },
     "excluded_by_reason": {
-      "disposition": 8,
+      "disposition": 7,
       "low_volume": 911,
       "no_quote": 2,
       "not_common_stock": 39,
-      "not_daytrade_listed": 10,
+      "not_daytrade_listed": 11,
       "price_out_of_range": 585
     }
   },
@@ -1190,7 +1190,7 @@
     {"market": "TPEX", "symbol": "6728", "reason": "low_volume", "name": "上洋", "industry": "38", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6730", "reason": "low_volume", "name": "常廣", "industry": "22", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6732", "reason": "low_volume", "name": "昇佳電子", "industry": "24", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
-    {"market": "TPEX", "symbol": "6733", "reason": "disposition", "name": "博晟生醫", "industry": "22", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": true, "halted": false, "changed": false, "special": false}},
+    {"market": "TPEX", "symbol": "6733", "reason": "not_daytrade_listed", "name": "博晟生醫", "industry": "22", "flags": {"daytrade": false, "sell_first_suspended": null, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6735", "reason": "low_volume", "name": "美達科技", "industry": "31", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6739", "reason": "price_out_of_range", "name": "竹陞科技", "industry": "31", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
     {"market": "TPEX", "symbol": "6761", "reason": "low_volume", "name": "穩得", "industry": "28", "flags": {"daytrade": true, "sell_first_suspended": false, "disposition": false, "halted": false, "changed": false, "special": false}},
