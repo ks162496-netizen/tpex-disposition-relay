@@ -2,9 +2,9 @@
   "schema_version": 1,
   "dataset": "chip_data",
   "market": "tpex",
-  "fetched_at_utc": "2027-01-01T15:12:40.725418Z",
-  "fetched_at_taipei": "2027-01-01T23:12:40.725418+08:00",
-  "last_attempt_at": "2027-01-01T15:12:29.480518+00:00",
+  "fetched_at_utc": "2027-01-01T15:12:43.454169Z",
+  "fetched_at_taipei": "2027-01-01T23:12:43.454169+08:00",
+  "last_attempt_at": "2027-01-01T17:55:38.221079+00:00",
   "source_publication_date": "UNKNOWN",
   "covered_through": "UNKNOWN",
   "stale": true,
@@ -19310,18 +19310,18 @@
       }
     ],
     "response_metadata": {
-      "etag": "\"6b37b17b-ca6df\"",
-      "last_modified": "Fri, 01 Jan 2027 14:00:27 GMT",
+      "etag": "\"6b37c68e-ca6df\"",
+      "last_modified": "Fri, 01 Jan 2027 15:30:22 GMT",
       "content_type": "application/json"
     },
-    "fetched_at_utc": "2027-01-01T15:12:40.725418Z",
-    "fetched_at_taipei": "2027-01-01T23:12:40.725418+08:00",
+    "fetched_at_utc": "2027-01-01T17:55:53.013578Z",
+    "fetched_at_taipei": "2027-01-02T01:55:53.013578+08:00",
     "source_publication_date": "UNKNOWN",
     "covered_through": "UNKNOWN",
     "refresh_status": "fresh_fetch_native_coverage_unknown",
     "refresh_error": null,
-    "last_attempt_at": "2027-01-01T15:12:29.480518Z",
-    "last_successful_fetch_at": "2027-01-01T15:12:40.725418Z",
+    "last_attempt_at": "2027-01-01T17:55:38.221079Z",
+    "last_successful_fetch_at": "2027-01-01T17:55:53.013578Z",
     "stale": true
   },
   "margin": {
@@ -40753,9 +40753,9 @@
     "fetched_at_taipei": "2027-01-01T23:12:43.454169+08:00",
     "source_publication_date": "UNKNOWN",
     "covered_through": "UNKNOWN",
-    "refresh_status": "fresh_fetch_native_coverage_unknown",
-    "refresh_error": null,
-    "last_attempt_at": "2027-01-01T15:12:29.480518Z",
+    "refresh_status": "stale_fallback",
+    "refresh_error": "BudgetExceeded",
+    "last_attempt_at": "2027-01-01T17:55:38.221079Z",
     "last_successful_fetch_at": "2027-01-01T15:12:43.454169Z",
     "stale": true
   }
